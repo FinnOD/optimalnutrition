@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Space Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Static GitHub Pages explorer</p>
+          <h1>Food Space Atlas</h1>
+          <p class="lede">
+            Compare foods by direct nutrition ratios or jump into precomputed similarity maps built from macros or macros plus micros.
+          </p>
+        </div>
+        <div class="hero-card">
+          <div class="stat">
+            <span id="food-count">0</span>
+            <label>foods loaded</label>
+          </div>
+          <p>
+            Click any point to inspect it and surface nearby foods in the currently selected embedding.
+          </p>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="controls-panel">
+          <div class="panel-block">
+            <h2>View Mode</h2>
+            <label>
+              Plot mode
+              <select id="plot-mode">
+                <option value="metric">Nutrition metrics</option>
+                <option value="embedding">Similarity embeddings</option>
+              </select>
+            </label>
+            <label>
+              Color points by
+              <select id="color-mode">
+                <option value="category">Category</option>
+                <option value="kcal">Calories</option>
+                <option value="protein_share">Protein share</option>
+                <option value="carb_share">Carb share</option>
+                <option value="fat_share">Fat share</option>
+              </select>
+            </label>
+            <label>
+              Search foods
+              <input id="search-input" type="search" placeholder="almond, egg, kale..." />
+            </label>
+          </div>
+
+          <div class="panel-block" id="metric-controls">
+            <h2>Metric Axes</h2>
+            <div class="axis-grid">
+              <label>
+                X metric
+                <select id="x-metric"></select>
+              </label>
+              <label>
+                X unit
+                <select id="x-unit"></select>
+              </label>
+              <label>
+                Y metric
+                <select id="y-metric"></select>
+              </label>
+              <label>
+                Y unit
+                <select id="y-unit"></select>
+              </label>
+            </div>
+            <p class="hint">
+              Ratios such as calories per gram, carbs per 100 kcal, or macro calorie share are computed in-browser from the exported nutrient table.
+            </p>
+          </div>
+
+          <div class="panel-block hidden" id="embedding-controls">
+            <h2>Embedding Axes</h2>
+            <label>
+              Embedding method
+              <select id="embedding-method">
+                <option value="pca">PCA</option>
+                <option value="tsne">t-SNE</option>
+                <option value="umap">UMAP</option>
+              </select>
+            </label>
+            <label>
+              Feature set
+              <select id="embedding-feature-set">
+                <option value="macros">Macros</option>
+                <option value="macros_micros">Macros + micros</option>
+              </select>
+            </label>
+            <p class="hint">
+              PCA, t-SNE, and UMAP are precomputed by Python so the published site stays fully static and GitHub Pages friendly.
+            </p>
+          </div>
+        </section>
+
+        <section class="plot-panel">
+          <div id="plot"></div>
+        </section>
+
+        <aside class="details-panel">
+          <div class="panel-block">
+            <h2>Selection</h2>
+            <div id="selection-card" class="selection-card empty">
+              Click a point to inspect that food.
+            </div>
+          </div>
+          <div class="panel-block">
+            <h2>Nearby Foods</h2>
+            <div id="neighbors-list" class="neighbors-list empty">
+              Nearby foods appear here when embedding mode is active.
+            </div>
+          </div>
+        </aside>
+      </main>
+    </div>
+  </body>
+</html>

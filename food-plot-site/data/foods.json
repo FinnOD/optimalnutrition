@@ -1,0 +1,6562 @@
+{
+  "generated_at": "2026-05-17T14:36:26.350863+00:00",
+  "source_dataset": "data/FoodData_Central_foundation_food_json_2026-04-30.json",
+  "food_count": 95,
+  "metrics": {
+    "energy_kcal": {
+      "number": "208",
+      "label": "Calories",
+      "unit": "kcal"
+    },
+    "protein_g": {
+      "number": "203",
+      "label": "Protein",
+      "unit": "g"
+    },
+    "fat_g": {
+      "number": "204",
+      "label": "Fat",
+      "unit": "g"
+    },
+    "carbs_g": {
+      "number": "205",
+      "label": "Carbs",
+      "unit": "g"
+    },
+    "fiber_g": {
+      "number": "291",
+      "label": "Fiber",
+      "unit": "g"
+    },
+    "calcium_mg": {
+      "number": "301",
+      "label": "Calcium",
+      "unit": "mg"
+    },
+    "iron_mg": {
+      "number": "303",
+      "label": "Iron",
+      "unit": "mg"
+    },
+    "magnesium_mg": {
+      "number": "304",
+      "label": "Magnesium",
+      "unit": "mg"
+    },
+    "phosphorus_mg": {
+      "number": "305",
+      "label": "Phosphorus",
+      "unit": "mg"
+    },
+    "potassium_mg": {
+      "number": "306",
+      "label": "Potassium",
+      "unit": "mg"
+    },
+    "sodium_mg": {
+      "number": "307",
+      "label": "Sodium",
+      "unit": "mg"
+    },
+    "zinc_mg": {
+      "number": "309",
+      "label": "Zinc",
+      "unit": "mg"
+    },
+    "copper_mg": {
+      "number": "312",
+      "label": "Copper",
+      "unit": "mg"
+    },
+    "manganese_mg": {
+      "number": "315",
+      "label": "Manganese",
+      "unit": "mg"
+    },
+    "selenium_mcg": {
+      "number": "317",
+      "label": "Selenium",
+      "unit": "mcg"
+    },
+    "vitamin_a_rae_mcg": {
+      "number": "320",
+      "label": "Vitamin A (RAE)",
+      "unit": "mcg"
+    },
+    "vitamin_e_mg": {
+      "number": "323",
+      "label": "Vitamin E",
+      "unit": "mg"
+    },
+    "vitamin_c_mg": {
+      "number": "401",
+      "label": "Vitamin C",
+      "unit": "mg"
+    },
+    "thiamin_mg": {
+      "number": "404",
+      "label": "Thiamin",
+      "unit": "mg"
+    },
+    "riboflavin_mg": {
+      "number": "405",
+      "label": "Riboflavin",
+      "unit": "mg"
+    },
+    "niacin_mg": {
+      "number": "406",
+      "label": "Niacin",
+      "unit": "mg"
+    },
+    "vitamin_b6_mg": {
+      "number": "415",
+      "label": "Vitamin B6",
+      "unit": "mg"
+    },
+    "folate_mcg": {
+      "number": "417",
+      "label": "Folate",
+      "unit": "mcg"
+    },
+    "choline_mg": {
+      "number": "421",
+      "label": "Choline",
+      "unit": "mg"
+    },
+    "vitamin_k_mcg": {
+      "number": "430",
+      "label": "Vitamin K",
+      "unit": "mcg"
+    }
+  },
+  "embedding_feature_sets": {
+    "macros": [
+      "energy_kcal",
+      "protein_g",
+      "fat_g",
+      "carbs_g",
+      "fiber_g"
+    ],
+    "macros_micros": [
+      "energy_kcal",
+      "protein_g",
+      "fat_g",
+      "carbs_g",
+      "fiber_g",
+      "calcium_mg",
+      "iron_mg",
+      "magnesium_mg",
+      "phosphorus_mg",
+      "potassium_mg",
+      "sodium_mg",
+      "zinc_mg",
+      "copper_mg",
+      "manganese_mg",
+      "selenium_mcg",
+      "vitamin_a_rae_mcg",
+      "vitamin_e_mg",
+      "vitamin_c_mg",
+      "thiamin_mg",
+      "riboflavin_mg",
+      "niacin_mg",
+      "vitamin_b6_mg",
+      "folate_mcg",
+      "choline_mg",
+      "vitamin_k_mcg"
+    ]
+  },
+  "feature_coverage": {
+    "energy_kcal": 95,
+    "protein_g": 95,
+    "fat_g": 95,
+    "carbs_g": 95,
+    "fiber_g": 38,
+    "calcium_mg": 91,
+    "iron_mg": 91,
+    "magnesium_mg": 91,
+    "phosphorus_mg": 91,
+    "potassium_mg": 91,
+    "sodium_mg": 90,
+    "zinc_mg": 91,
+    "copper_mg": 91,
+    "manganese_mg": 91,
+    "selenium_mcg": 68,
+    "vitamin_a_rae_mcg": 45,
+    "vitamin_e_mg": 49,
+    "vitamin_c_mg": 30,
+    "thiamin_mg": 67,
+    "riboflavin_mg": 73,
+    "niacin_mg": 72,
+    "vitamin_b6_mg": 72,
+    "folate_mcg": 46,
+    "choline_mg": 27,
+    "vitamin_k_mcg": 39
+  },
+  "foods": [
+    {
+      "description": "Oil, coconut",
+      "fdc_id": 330458,
+      "category": "Fats and Oils",
+      "nutrients": {
+        "energy_kcal": 833.0,
+        "protein_g": 0.0,
+        "fat_g": 99.1,
+        "carbs_g": 0.84,
+        "fiber_g": null,
+        "calcium_mg": 1.0,
+        "iron_mg": 0.05,
+        "magnesium_mg": 0.0,
+        "phosphorus_mg": 0.0,
+        "potassium_mg": 0.0,
+        "sodium_mg": 0.0,
+        "zinc_mg": 0.02,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.11,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": 0.6
+      },
+      "macro_shares": {
+        "protein": 0.0,
+        "fat": 0.9962469003418001,
+        "carbs": 0.0037530996581998525
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.3915455504977772,
+            -0.21484563136239634
+          ],
+          "tsne": [
+            -4.146951675415039,
+            0.19309435784816742
+          ],
+          "umap": [
+            10.000120162963867,
+            -0.15584371984004974
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -4.285125934780677,
+            0.06737353039621931
+          ],
+          "tsne": [
+            -8.400932312011719,
+            -0.30653607845306396
+          ],
+          "umap": [
+            11.001081466674805,
+            2.3200888633728027
+          ]
+        }
+      }
+    },
+    {
+      "description": "Egg, yolk, dried",
+      "fdc_id": 329716,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 654.0,
+        "protein_g": 34.2,
+        "fat_g": 55.5,
+        "carbs_g": 1.07,
+        "fiber_g": null,
+        "calcium_mg": 270.0,
+        "iron_mg": 9.28,
+        "magnesium_mg": 26.0,
+        "phosphorus_mg": 982.0,
+        "potassium_mg": 231.0,
+        "sodium_mg": 149.0,
+        "zinc_mg": 7.11,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.2135564644540885,
+        "fat": 0.7797620906053888,
+        "carbs": 0.006681444940522651
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.7234852478044904,
+            -1.0092515523881438
+          ],
+          "tsne": [
+            -7.273446559906006,
+            -2.1809446811676025
+          ],
+          "umap": [
+            11.291241645812988,
+            -0.8703330159187317
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.8877882383402746,
+            -2.6148189821690746
+          ],
+          "tsne": [
+            4.828840732574463,
+            6.6969709396362305
+          ],
+          "umap": [
+            6.113555431365967,
+            4.118772983551025
+          ]
+        }
+      }
+    },
+    {
+      "description": "Nuts, almonds, dry roasted, with salt added",
+      "fdc_id": 323294,
+      "category": "Nut and Seed Products",
+      "nutrients": {
+        "energy_kcal": 620.0,
+        "protein_g": 20.4,
+        "fat_g": 57.8,
+        "carbs_g": 16.2,
+        "fiber_g": 11.0,
+        "calcium_mg": 273.0,
+        "iron_mg": 3.17,
+        "magnesium_mg": 258.0,
+        "phosphorus_mg": 456.0,
+        "potassium_mg": 684.0,
+        "sodium_mg": 256.0,
+        "zinc_mg": 2.8,
+        "copper_mg": 0.87,
+        "manganese_mg": 2.02,
+        "selenium_mcg": 0.0,
+        "vitamin_a_rae_mcg": 2.0,
+        "vitamin_e_mg": 19.0,
+        "vitamin_c_mg": 0.0,
+        "thiamin_mg": 0.079,
+        "riboflavin_mg": 1.57,
+        "niacin_mg": 3.1,
+        "vitamin_b6_mg": 0.075,
+        "folate_mcg": 35.0,
+        "choline_mg": 60.8,
+        "vitamin_k_mcg": 0.0
+      },
+      "macro_shares": {
+        "protein": 0.12241224122412242,
+        "fat": 0.7803780378037803,
+        "carbs": 0.09720972097209722
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            3.272652573488046,
+            2.050567853968257
+          ],
+          "tsne": [
+            1.4980523586273193,
+            4.391297817230225
+          ],
+          "umap": [
+            8.302669525146484,
+            -0.8837323784828186
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            7.828841319337116,
+            2.114689425713396
+          ],
+          "tsne": [
+            9.45008659362793,
+            -3.236623764038086
+          ],
+          "umap": [
+            9.126456260681152,
+            4.876064777374268
+          ]
+        }
+      }
+    },
+    {
+      "description": "Seeds, sunflower seed kernels, dry roasted, with salt added",
+      "fdc_id": 325524,
+      "category": "Nut and Seed Products",
+      "nutrients": {
+        "energy_kcal": 612.0,
+        "protein_g": 21.0,
+        "fat_g": 56.1,
+        "carbs_g": 17.1,
+        "fiber_g": 10.3,
+        "calcium_mg": 78.0,
+        "iron_mg": 5.21,
+        "magnesium_mg": 358.0,
+        "phosphorus_mg": 750.0,
+        "potassium_mg": 689.0,
+        "sodium_mg": 532.0,
+        "zinc_mg": 6.0,
+        "copper_mg": 1.83,
+        "manganese_mg": 2.89,
+        "selenium_mcg": 80.4,
+        "vitamin_a_rae_mcg": 1.0,
+        "vitamin_e_mg": 19.6,
+        "vitamin_c_mg": 0.0,
+        "thiamin_mg": 0.473,
+        "riboflavin_mg": 0.507,
+        "niacin_mg": 6.96,
+        "vitamin_b6_mg": 0.76,
+        "folate_mcg": 169.0,
+        "choline_mg": 52.0,
+        "vitamin_k_mcg": 1.2
+      },
+      "macro_shares": {
+        "protein": 0.12779552715654952,
+        "fat": 0.7681424007302601,
+        "carbs": 0.10406207211319032
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            3.220286366730828,
+            1.9938727037682056
+          ],
+          "tsne": [
+            1.4952201843261719,
+            4.382822513580322
+          ],
+          "umap": [
+            8.46092700958252,
+            -1.0121043920516968
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            10.498498135259172,
+            3.2487489996156884
+          ],
+          "tsne": [
+            9.32166862487793,
+            -3.507044553756714
+          ],
+          "umap": [
+            9.377081871032715,
+            5.0331010818481445
+          ]
+        }
+      }
+    },
+    {
+      "description": "Egg, whole, dried",
+      "fdc_id": 329490,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 575.0,
+        "protein_g": 48.1,
+        "fat_g": 39.8,
+        "carbs_g": 1.87,
+        "fiber_g": null,
+        "calcium_mg": 220.0,
+        "iron_mg": 6.97,
+        "magnesium_mg": 44.6,
+        "phosphorus_mg": 770.0,
+        "potassium_mg": 468.0,
+        "sodium_mg": 485.0,
+        "zinc_mg": 5.02,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.34475344036697253,
+        "fat": 0.6418434633027523,
+        "carbs": 0.013403096330275232
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.6509082700909703,
+            -0.8973796259163879
+          ],
+          "tsne": [
+            -6.818737030029297,
+            -2.6214380264282227
+          ],
+          "umap": [
+            11.189370155334473,
+            -1.0074338912963867
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.90694723909169,
+            -2.5119486157356374
+          ],
+          "tsne": [
+            4.927955627441406,
+            6.640998363494873
+          ],
+          "umap": [
+            6.119515419006348,
+            4.055845260620117
+          ]
+        }
+      }
+    },
+    {
+      "description": "Pork, cured, bacon, cooked, restaurant",
+      "fdc_id": 749420,
+      "category": "Pork Products",
+      "nutrients": {
+        "energy_kcal": 500.0,
+        "protein_g": 40.9,
+        "fat_g": 36.5,
+        "carbs_g": 2.1,
+        "fiber_g": null,
+        "calcium_mg": 13.0,
+        "iron_mg": 1.28,
+        "magnesium_mg": 36.5,
+        "phosphorus_mg": 415.0,
+        "potassium_mg": 557.0,
+        "sodium_mg": 1830.0,
+        "zinc_mg": 3.56,
+        "copper_mg": 0.13,
+        "manganese_mg": 0.02,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.32687312687312686,
+        "fat": 0.6563436563436563,
+        "carbs": 0.016783216783216783
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.4534114477090205,
+            -0.8373584665521949
+          ],
+          "tsne": [
+            -6.412221908569336,
+            -2.466478109359741
+          ],
+          "umap": [
+            11.053074836730957,
+            -1.2775192260742188
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.9442570518326805,
+            -2.1627080318939838
+          ],
+          "tsne": [
+            5.606835842132568,
+            4.809436321258545
+          ],
+          "umap": [
+            6.945752143859863,
+            4.331789016723633
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, soy, full-fat",
+      "fdc_id": 1104766,
+      "category": "Legumes and Legume Products",
+      "nutrients": {
+        "energy_kcal": 452.0,
+        "protein_g": 38.6,
+        "fat_g": 20.7,
+        "carbs_g": 27.9,
+        "fiber_g": null,
+        "calcium_mg": 258.0,
+        "iron_mg": 9.51,
+        "magnesium_mg": 254.0,
+        "phosphorus_mg": 607.0,
+        "potassium_mg": 1860.0,
+        "sodium_mg": 2.0,
+        "zinc_mg": 3.75,
+        "copper_mg": 1.09,
+        "manganese_mg": 3.16,
+        "selenium_mcg": 14.3,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.362,
+        "riboflavin_mg": 0.363,
+        "niacin_mg": 2.74,
+        "vitamin_b6_mg": 0.34,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.34136634976785324,
+        "fat": 0.41189476011496795,
+        "carbs": 0.24673889011717887
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.0071695945805548,
+            0.5136231224371443
+          ],
+          "tsne": [
+            -3.35614275932312,
+            -2.039809226989746
+          ],
+          "umap": [
+            9.418608665466309,
+            -1.3510299921035767
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            6.413995311380079,
+            2.481148797410908
+          ],
+          "tsne": [
+            8.108875274658203,
+            -5.210627555847168
+          ],
+          "umap": [
+            9.81523609161377,
+            4.901025772094727
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cookies, oatmeal, soft, with raisins",
+      "fdc_id": 333008,
+      "category": "Baked Products",
+      "nutrients": {
+        "energy_kcal": 430.0,
+        "protein_g": 5.79,
+        "fat_g": 14.3,
+        "carbs_g": 69.6,
+        "fiber_g": 3.3,
+        "calcium_mg": 29.0,
+        "iron_mg": 2.28,
+        "magnesium_mg": 32.4,
+        "phosphorus_mg": 111.0,
+        "potassium_mg": 245.0,
+        "sodium_mg": 314.0,
+        "zinc_mg": 0.62,
+        "copper_mg": 0.141,
+        "manganese_mg": 0.755,
+        "selenium_mcg": 6.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 2.69,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.295,
+        "riboflavin_mg": 0.218,
+        "niacin_mg": 2.11,
+        "vitamin_b6_mg": 0.07,
+        "folate_mcg": 34.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 17.1
+      },
+      "macro_shares": {
+        "protein": 0.053827918003067916,
+        "fat": 0.29912146144191887,
+        "carbs": 0.6470506205550132
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.109592260420761,
+            1.8354792757681897
+          ],
+          "tsne": [
+            0.9973174333572388,
+            0.723471999168396
+          ],
+          "umap": [
+            7.3529815673828125,
+            -0.9817590117454529
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.6445670401865775,
+            1.9190836418432176
+          ],
+          "tsne": [
+            4.255145072937012,
+            -2.535726547241211
+          ],
+          "umap": [
+            9.115674018859863,
+            3.970362663269043
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, parmesan, grated",
+      "fdc_id": 325036,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 421.0,
+        "protein_g": 29.6,
+        "fat_g": 28.0,
+        "carbs_g": 12.4,
+        "fiber_g": null,
+        "calcium_mg": 884.0,
+        "iron_mg": 0.45,
+        "magnesium_mg": 34.9,
+        "phosphorus_mg": 634.0,
+        "potassium_mg": 184.0,
+        "sodium_mg": 1750.0,
+        "zinc_mg": 4.33,
+        "copper_mg": 0.04,
+        "manganese_mg": 0.066,
+        "selenium_mcg": 35.0,
+        "vitamin_a_rae_mcg": 228.0,
+        "vitamin_e_mg": 0.51,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.027,
+        "riboflavin_mg": 0.345,
+        "niacin_mg": 0.078,
+        "vitamin_b6_mg": 0.081,
+        "folate_mcg": 6.0,
+        "choline_mg": 14.1,
+        "vitamin_k_mcg": 1.7
+      },
+      "macro_shares": {
+        "protein": 0.28190476190476194,
+        "fat": 0.6,
+        "carbs": 0.1180952380952381
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.01104521800854,
+            0.08288314672464475
+          ],
+          "tsne": [
+            -4.062648296356201,
+            -2.1616101264953613
+          ],
+          "umap": [
+            9.543543815612793,
+            -1.2221297025680542
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.68650991390401,
+            -3.3704222822557264
+          ],
+          "tsne": [
+            2.4303178787231445,
+            8.456297874450684
+          ],
+          "umap": [
+            4.821045875549316,
+            3.557230234146118
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, cheddar",
+      "fdc_id": 328637,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 408.0,
+        "protein_g": 23.3,
+        "fat_g": 34.0,
+        "carbs_g": 2.44,
+        "fiber_g": null,
+        "calcium_mg": 707.0,
+        "iron_mg": 0.16,
+        "magnesium_mg": 26.8,
+        "phosphorus_mg": 458.0,
+        "potassium_mg": 77.0,
+        "sodium_mg": 654.0,
+        "zinc_mg": 3.67,
+        "copper_mg": 0.033,
+        "manganese_mg": 0.026,
+        "selenium_mcg": 28.3,
+        "vitamin_a_rae_mcg": 316.0,
+        "vitamin_e_mg": 0.75,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.029,
+        "riboflavin_mg": 0.441,
+        "niacin_mg": 0.052,
+        "vitamin_b6_mg": 0.069,
+        "folate_mcg": 21.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 2.4
+      },
+      "macro_shares": {
+        "protein": 0.22789514866979654,
+        "fat": 0.7482394366197183,
+        "carbs": 0.02386541471048513
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.0378309006998356,
+            -0.6836441978481782
+          ],
+          "tsne": [
+            -6.023942470550537,
+            -1.8431766033172607
+          ],
+          "umap": [
+            10.640115737915039,
+            -1.0058848857879639
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.3600444156442397,
+            -3.3284219707701768
+          ],
+          "tsne": [
+            1.0863385200500488,
+            7.9061479568481445
+          ],
+          "umap": [
+            4.921184539794922,
+            3.859713554382324
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, swiss",
+      "fdc_id": 746767,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 393.0,
+        "protein_g": 27.0,
+        "fat_g": 31.0,
+        "carbs_g": 1.44,
+        "fiber_g": null,
+        "calcium_mg": 890.0,
+        "iron_mg": 0.13,
+        "magnesium_mg": 33.4,
+        "phosphorus_mg": 574.0,
+        "potassium_mg": 71.0,
+        "sodium_mg": 185.0,
+        "zinc_mg": 4.37,
+        "copper_mg": 0.047,
+        "manganese_mg": 0.027,
+        "selenium_mcg": 30.1,
+        "vitamin_a_rae_mcg": 292.0,
+        "vitamin_e_mg": 0.6,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.011,
+        "riboflavin_mg": 0.303,
+        "niacin_mg": 0.06,
+        "vitamin_b6_mg": 0.07,
+        "folate_mcg": 9.0,
+        "choline_mg": 13.8,
+        "vitamin_k_mcg": 1.4
+      },
+      "macro_shares": {
+        "protein": 0.27497708524289644,
+        "fat": 0.7103574702108157,
+        "carbs": 0.01466544454628781
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            2.064505878023019,
+            -0.919905957840351
+          ],
+          "tsne": [
+            -6.799313068389893,
+            -1.4246153831481934
+          ],
+          "umap": [
+            10.804289817810059,
+            -0.7948712110519409
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.1560497022603868,
+            -3.527665782719836
+          ],
+          "tsne": [
+            1.50881826877594,
+            8.636855125427246
+          ],
+          "umap": [
+            4.923343181610107,
+            3.804499387741089
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sugars, granulated",
+      "fdc_id": 746784,
+      "category": "Sweets",
+      "nutrients": {
+        "energy_kcal": 385.0,
+        "protein_g": 0.0,
+        "fat_g": 0.32,
+        "carbs_g": 99.6,
+        "fiber_g": null,
+        "calcium_mg": 1.0,
+        "iron_mg": 0.05,
+        "magnesium_mg": 0.3,
+        "phosphorus_mg": 0.0,
+        "potassium_mg": 2.0,
+        "sodium_mg": 1.0,
+        "zinc_mg": 0.01,
+        "copper_mg": 0.007,
+        "manganese_mg": 0.004,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.0,
+        "fat": 0.007177033492822967,
+        "carbs": 0.992822966507177
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.1678051452455693,
+            2.3501417307067367
+          ],
+          "tsne": [
+            4.9465556144714355,
+            -2.2401018142700195
+          ],
+          "umap": [
+            4.854619026184082,
+            -1.0451374053955078
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -4.783894442587319,
+            2.213730149429404
+          ],
+          "tsne": [
+            -8.343896865844727,
+            -0.36866363883018494
+          ],
+          "umap": [
+            10.806587219238281,
+            2.480593204498291
+          ]
+        }
+      }
+    },
+    {
+      "description": "Egg, white, dried",
+      "fdc_id": 323793,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 376.0,
+        "protein_g": 79.9,
+        "fat_g": 0.65,
+        "carbs_g": 6.02,
+        "fiber_g": null,
+        "calcium_mg": 104.0,
+        "iron_mg": 0.0,
+        "magnesium_mg": 87.6,
+        "phosphorus_mg": 107.0,
+        "potassium_mg": 959.0,
+        "sodium_mg": 1250.0,
+        "zinc_mg": 0.43,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.9143707264040283,
+        "fat": 0.016736760793064975,
+        "carbs": 0.06889251280290674
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.1921221588565278,
+            -0.3004102739169569
+          ],
+          "tsne": [
+            -1.782140851020813,
+            1.8300621509552002
+          ],
+          "umap": [
+            7.85128116607666,
+            2.2973458766937256
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.5952862847992589,
+            -1.294515363694345
+          ],
+          "tsne": [
+            2.1829237937927246,
+            4.118534088134766
+          ],
+          "umap": [
+            7.514871597290039,
+            3.890998125076294
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, American, restaurant",
+      "fdc_id": 747429,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 375.0,
+        "protein_g": 17.5,
+        "fat_g": 31.1,
+        "carbs_g": 6.35,
+        "fiber_g": null,
+        "calcium_mg": 508.0,
+        "iron_mg": 0.24,
+        "magnesium_mg": 25.0,
+        "phosphorus_mg": 380.0,
+        "potassium_mg": 173.0,
+        "sodium_mg": 1600.0,
+        "zinc_mg": 2.45,
+        "copper_mg": 0.042,
+        "manganese_mg": 0.018,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.18651745270450304,
+        "fat": 0.7458033573141486,
+        "carbs": 0.06767918998134824
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.7785619280867586,
+            -0.18294319783693685
+          ],
+          "tsne": [
+            -4.637022018432617,
+            -1.5544534921646118
+          ],
+          "umap": [
+            9.810011863708496,
+            -0.6638563871383667
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.9910030150517706,
+            -2.347239629644239
+          ],
+          "tsne": [
+            2.6593515872955322,
+            6.438844203948975
+          ],
+          "umap": [
+            5.74838924407959,
+            3.707087516784668
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, whole wheat, unenriched",
+      "fdc_id": 790085,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 370.0,
+        "protein_g": 15.1,
+        "fat_g": 2.73,
+        "carbs_g": 71.2,
+        "fiber_g": 10.6,
+        "calcium_mg": 38.0,
+        "iron_mg": 3.86,
+        "magnesium_mg": 136.0,
+        "phosphorus_mg": 352.0,
+        "potassium_mg": 376.0,
+        "sodium_mg": 3.0,
+        "zinc_mg": 3.24,
+        "copper_mg": 0.452,
+        "manganese_mg": 3.56,
+        "selenium_mcg": 23.6,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.504,
+        "riboflavin_mg": 0.128,
+        "niacin_mg": 5.55,
+        "vitamin_b6_mg": 0.268,
+        "folate_mcg": 39.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.16334478189144605,
+        "fat": 0.06644671011709982,
+        "carbs": 0.7702085079914542
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.526489617936651,
+            3.048574533652395
+          ],
+          "tsne": [
+            2.633091449737549,
+            3.385709047317505
+          ],
+          "umap": [
+            8.041823387145996,
+            -1.216576337814331
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            4.84426424430035,
+            3.870687495822524
+          ],
+          "tsne": [
+            6.339962005615234,
+            -5.4613938331604
+          ],
+          "umap": [
+            9.89538288116455,
+            4.715718746185303
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, wheat, all-purpose, enriched, bleached",
+      "fdc_id": 789890,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 366.0,
+        "protein_g": 10.9,
+        "fat_g": 1.48,
+        "carbs_g": 77.3,
+        "fiber_g": null,
+        "calcium_mg": 19.0,
+        "iron_mg": 5.62,
+        "magnesium_mg": 26.7,
+        "phosphorus_mg": 108.0,
+        "potassium_mg": 136.0,
+        "sodium_mg": 2.0,
+        "zinc_mg": 0.72,
+        "copper_mg": 0.155,
+        "manganese_mg": 0.758,
+        "selenium_mcg": 15.7,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.939,
+        "riboflavin_mg": 0.443,
+        "niacin_mg": 6.74,
+        "vitamin_b6_mg": 0.066,
+        "folate_mcg": 160.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.11908663826067956,
+        "fat": 0.03638151425762045,
+        "carbs": 0.8445318474817
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.29585286313905623,
+            1.5366277271259687
+          ],
+          "tsne": [
+            2.7647571563720703,
+            0.10558899492025375
+          ],
+          "umap": [
+            7.0261054039001465,
+            -2.207435131072998
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.511756061609494,
+            3.762721957337248
+          ],
+          "tsne": [
+            5.823817253112793,
+            -8.302538871765137
+          ],
+          "umap": [
+            10.424904823303223,
+            4.954544544219971
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, soy, defatted",
+      "fdc_id": 1104705,
+      "category": "Legumes and Legume Products",
+      "nutrients": {
+        "energy_kcal": 366.0,
+        "protein_g": 51.1,
+        "fat_g": 3.33,
+        "carbs_g": 32.9,
+        "fiber_g": null,
+        "calcium_mg": 338.0,
+        "iron_mg": 7.34,
+        "magnesium_mg": 313.0,
+        "phosphorus_mg": 726.0,
+        "potassium_mg": 2480.0,
+        "sodium_mg": 2.0,
+        "zinc_mg": 4.44,
+        "copper_mg": 1.51,
+        "manganese_mg": 3.81,
+        "selenium_mcg": 45.8,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.542,
+        "riboflavin_mg": 0.298,
+        "niacin_mg": 3.43,
+        "vitamin_b6_mg": 0.618,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.5585157253326776,
+        "fat": 0.08189195835724239,
+        "carbs": 0.35959231631008004
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.3026819672813459,
+            0.6382514190404036
+          ],
+          "tsne": [
+            -1.1456505060195923,
+            1.3749109506607056
+          ],
+          "umap": [
+            8.007769584655762,
+            -2.075469970703125
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            7.241012958948874,
+            3.0692833363314174
+          ],
+          "tsne": [
+            8.157065391540527,
+            -5.2135138511657715
+          ],
+          "umap": [
+            9.774846076965332,
+            5.034585475921631
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, pasteurized process, American, vitamin D fortified",
+      "fdc_id": 325198,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 366.0,
+        "protein_g": 18.0,
+        "fat_g": 30.6,
+        "carbs_g": 5.27,
+        "fiber_g": null,
+        "calcium_mg": 866.0,
+        "iron_mg": 0.48,
+        "magnesium_mg": 25.1,
+        "phosphorus_mg": 540.0,
+        "potassium_mg": 149.0,
+        "sodium_mg": 1660.0,
+        "zinc_mg": 2.42,
+        "copper_mg": 0.046,
+        "manganese_mg": 0.038,
+        "selenium_mcg": 20.4,
+        "vitamin_a_rae_mcg": 300.0,
+        "vitamin_e_mg": 0.79,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.015,
+        "riboflavin_mg": 0.247,
+        "niacin_mg": 0.095,
+        "vitamin_b6_mg": 0.056,
+        "folate_mcg": null,
+        "choline_mg": 19.2,
+        "vitamin_k_mcg": 3.2
+      },
+      "macro_shares": {
+        "protein": 0.19539730785931392,
+        "fat": 0.7473947025618759,
+        "carbs": 0.05720798957881024
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.7794249224547238,
+            -0.2867085433072905
+          ],
+          "tsne": [
+            -4.996026992797852,
+            -1.6792227029800415
+          ],
+          "umap": [
+            9.78494930267334,
+            -0.861897885799408
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.0726264399935175,
+            -3.032906169366197
+          ],
+          "tsne": [
+            2.3943114280700684,
+            7.579946517944336
+          ],
+          "umap": [
+            5.2860260009765625,
+            3.6348888874053955
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, rice, brown",
+      "fdc_id": 1104812,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 365.0,
+        "protein_g": 7.19,
+        "fat_g": 3.85,
+        "carbs_g": 75.5,
+        "fiber_g": null,
+        "calcium_mg": 10.0,
+        "iron_mg": 1.5,
+        "magnesium_mg": 124.0,
+        "phosphorus_mg": 319.0,
+        "potassium_mg": 265.0,
+        "sodium_mg": 1.0,
+        "zinc_mg": 1.91,
+        "copper_mg": 0.286,
+        "manganese_mg": 2.84,
+        "selenium_mcg": 9.68,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.322,
+        "riboflavin_mg": 0.008,
+        "niacin_mg": 5.99,
+        "vitamin_b6_mg": 0.132,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.07870611094387128,
+        "fat": 0.09482499110588107,
+        "carbs": 0.8264688979502477
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.409484167250804,
+            1.5526658724836113
+          ],
+          "tsne": [
+            1.7447385787963867,
+            -0.22037194669246674
+          ],
+          "umap": [
+            7.092742919921875,
+            -1.6448107957839966
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.3294004475395744,
+            3.2139346462723783
+          ],
+          "tsne": [
+            5.1276535987854,
+            -5.308499336242676
+          ],
+          "umap": [
+            9.92573070526123,
+            4.167481422424316
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, corn, yellow, fine meal, enriched",
+      "fdc_id": 790276,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 364.0,
+        "protein_g": 6.2,
+        "fat_g": 1.74,
+        "carbs_g": 80.8,
+        "fiber_g": 4.3,
+        "calcium_mg": 0.0,
+        "iron_mg": 4.44,
+        "magnesium_mg": 30.1,
+        "phosphorus_mg": 92.0,
+        "potassium_mg": 144.0,
+        "sodium_mg": 0.0,
+        "zinc_mg": 0.62,
+        "copper_mg": 0.082,
+        "manganese_mg": 0.172,
+        "selenium_mcg": 8.3,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.662,
+        "riboflavin_mg": 0.354,
+        "niacin_mg": 5.75,
+        "vitamin_b6_mg": 0.13,
+        "folate_mcg": 155.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.06819556728812627,
+        "fat": 0.043062200956937795,
+        "carbs": 0.8887422317549358
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.42741593162843394,
+            2.3018112722808017
+          ],
+          "tsne": [
+            2.586747407913208,
+            1.399787187576294
+          ],
+          "umap": [
+            7.610246181488037,
+            -1.6890605688095093
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.5107013291442135,
+            3.9272162058332096
+          ],
+          "tsne": [
+            5.117941856384277,
+            -8.37600040435791
+          ],
+          "umap": [
+            10.4993257522583,
+            4.817473411560059
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, bread, white, enriched, unbleached",
+      "fdc_id": 790146,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 363.0,
+        "protein_g": 14.3,
+        "fat_g": 1.65,
+        "carbs_g": 72.8,
+        "fiber_g": null,
+        "calcium_mg": 19.0,
+        "iron_mg": 5.55,
+        "magnesium_mg": 35.9,
+        "phosphorus_mg": 124.0,
+        "potassium_mg": 127.0,
+        "sodium_mg": 3.0,
+        "zinc_mg": 1.06,
+        "copper_mg": 0.194,
+        "manganese_mg": 0.751,
+        "selenium_mcg": 33.3,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.953,
+        "riboflavin_mg": 0.436,
+        "niacin_mg": 6.56,
+        "vitamin_b6_mg": 0.079,
+        "folate_mcg": 145.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.15746730901582934,
+        "fat": 0.04088093599449415,
+        "carbs": 0.8016517549896764
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.44547112263868094,
+            1.433356799632743
+          ],
+          "tsne": [
+            2.118530750274658,
+            0.2518778145313263
+          ],
+          "umap": [
+            7.374903202056885,
+            -2.0881919860839844
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.960199680282508,
+            3.4750476309206952
+          ],
+          "tsne": [
+            5.941826820373535,
+            -7.935324668884277
+          ],
+          "umap": [
+            10.710372924804688,
+            4.630726337432861
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, wheat, all-purpose, unenriched, unbleached",
+      "fdc_id": 790018,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 362.0,
+        "protein_g": 12.0,
+        "fat_g": 1.7,
+        "carbs_g": 74.6,
+        "fiber_g": 3.0,
+        "calcium_mg": 22.0,
+        "iron_mg": 1.18,
+        "magnesium_mg": 36.1,
+        "phosphorus_mg": 134.0,
+        "potassium_mg": 150.0,
+        "sodium_mg": 2.0,
+        "zinc_mg": 1.15,
+        "copper_mg": 0.212,
+        "manganese_mg": 0.819,
+        "selenium_mcg": 20.1,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.298,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 1.59,
+        "vitamin_b6_mg": 0.085,
+        "folate_mcg": 23.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.13270666298037048,
+        "fat": 0.042300248824993086,
+        "carbs": 0.8249930881946363
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.5085967773230974,
+            1.7396630857763185
+          ],
+          "tsne": [
+            2.563270330429077,
+            0.6595092415809631
+          ],
+          "umap": [
+            7.491779327392578,
+            -2.2764687538146973
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.8130156719434952,
+            2.183060744849959
+          ],
+          "tsne": [
+            3.9920337200164795,
+            -4.88264799118042
+          ],
+          "umap": [
+            9.725823402404785,
+            3.953101634979248
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, rice, white, unenriched",
+      "fdc_id": 790214,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 359.0,
+        "protein_g": 6.94,
+        "fat_g": 1.3,
+        "carbs_g": 79.8,
+        "fiber_g": 0.5,
+        "calcium_mg": 6.0,
+        "iron_mg": 0.22,
+        "magnesium_mg": 22.9,
+        "phosphorus_mg": 94.0,
+        "potassium_mg": 75.0,
+        "sodium_mg": 5.0,
+        "zinc_mg": 1.19,
+        "copper_mg": 0.209,
+        "manganese_mg": 0.892,
+        "selenium_mcg": 5.3,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.09,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 1.25,
+        "vitamin_b6_mg": 0.052,
+        "folate_mcg": 16.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.07739920816372052,
+        "fat": 0.032621424190040715,
+        "carbs": 0.8899793676462389
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.5068541803274771,
+            0.6099372774065936
+          ],
+          "tsne": [
+            1.577309489250183,
+            -2.253098487854004
+          ],
+          "umap": [
+            6.960620403289795,
+            -1.4951502084732056
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.049969911802668,
+            1.6692632856699077
+          ],
+          "tsne": [
+            2.3286783695220947,
+            -5.189516067504883
+          ],
+          "umap": [
+            9.871198654174805,
+            3.4198050498962402
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, wheat, all-purpose, enriched, unbleached",
+      "fdc_id": 789951,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 358.0,
+        "protein_g": 13.1,
+        "fat_g": 1.48,
+        "carbs_g": 73.2,
+        "fiber_g": null,
+        "calcium_mg": 21.0,
+        "iron_mg": 5.41,
+        "magnesium_mg": 33.3,
+        "phosphorus_mg": 115.0,
+        "potassium_mg": 135.0,
+        "sodium_mg": 4.0,
+        "zinc_mg": 0.9,
+        "copper_mg": 0.172,
+        "manganese_mg": 0.875,
+        "selenium_mcg": 14.2,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 1.05,
+        "riboflavin_mg": 0.467,
+        "niacin_mg": 7.07,
+        "vitamin_b6_mg": 0.079,
+        "folate_mcg": 159.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.1461564208412362,
+        "fat": 0.03715273903826844,
+        "carbs": 0.8166908401204954
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.36852215813575967,
+            1.4591220276906538
+          ],
+          "tsne": [
+            2.3474090099334717,
+            0.14229825139045715
+          ],
+          "umap": [
+            7.293044090270996,
+            -2.247178554534912
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.866890767912662,
+            3.802641608151301
+          ],
+          "tsne": [
+            6.095414638519287,
+            -8.263845443725586
+          ],
+          "umap": [
+            10.570169448852539,
+            4.7521491050720215
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, rice, glutinous",
+      "fdc_id": 1104867,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 358.0,
+        "protein_g": 6.69,
+        "fat_g": 1.16,
+        "carbs_g": 80.1,
+        "fiber_g": null,
+        "calcium_mg": 10.0,
+        "iron_mg": 0.34,
+        "magnesium_mg": 21.2,
+        "phosphorus_mg": 63.0,
+        "potassium_mg": 80.0,
+        "sodium_mg": 6.0,
+        "zinc_mg": 1.34,
+        "copper_mg": 0.17,
+        "manganese_mg": 0.995,
+        "selenium_mcg": 2.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.053,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 1.12,
+        "vitamin_b6_mg": 0.044,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.07483221476510069,
+        "fat": 0.029194630872483224,
+        "carbs": 0.8959731543624161
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.008844543349403095,
+            1.6702498975926388
+          ],
+          "tsne": [
+            2.939995050430298,
+            -0.26346325874328613
+          ],
+          "umap": [
+            6.854152202606201,
+            -2.0224266052246094
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.8980638929418989,
+            1.9899625104760854
+          ],
+          "tsne": [
+            2.7096853256225586,
+            -4.788241386413574
+          ],
+          "umap": [
+            9.782407760620117,
+            3.506502389907837
+          ]
+        }
+      }
+    },
+    {
+      "description": "Flour, pastry, unenriched, unbleached",
+      "fdc_id": 1104913,
+      "category": "Cereal Grains and Pasta",
+      "nutrients": {
+        "energy_kcal": 358.0,
+        "protein_g": 8.75,
+        "fat_g": 1.64,
+        "carbs_g": 77.2,
+        "fiber_g": null,
+        "calcium_mg": 17.0,
+        "iron_mg": 0.87,
+        "magnesium_mg": 22.4,
+        "phosphorus_mg": 102.0,
+        "potassium_mg": 142.0,
+        "sodium_mg": 1.0,
+        "zinc_mg": 0.74,
+        "copper_mg": 0.159,
+        "manganese_mg": 0.635,
+        "selenium_mcg": 5.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.146,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 0.988,
+        "vitamin_b6_mg": 0.065,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.09761267291387773,
+        "fat": 0.04116465863453815,
+        "carbs": 0.8612226684515841
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.21424926818197823,
+            1.5735369609163965
+          ],
+          "tsne": [
+            2.4260964393615723,
+            -0.27557864785194397
+          ],
+          "umap": [
+            7.198339462280273,
+            -2.1193273067474365
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.46581437873406123,
+            1.9894258497100792
+          ],
+          "tsne": [
+            3.223041534423828,
+            -4.7421674728393555
+          ],
+          "umap": [
+            10.08057689666748,
+            3.7293925285339355
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sausage, pork, chorizo, link or ground, cooked, pan-fried",
+      "fdc_id": 746781,
+      "category": "Sausages and Luncheon Meats",
+      "nutrients": {
+        "energy_kcal": 346.0,
+        "protein_g": 19.3,
+        "fat_g": 28.1,
+        "carbs_g": 2.63,
+        "fiber_g": null,
+        "calcium_mg": 37.0,
+        "iron_mg": 2.34,
+        "magnesium_mg": 30.1,
+        "phosphorus_mg": 207.0,
+        "potassium_mg": 435.0,
+        "sodium_mg": 983.0,
+        "zinc_mg": 2.19,
+        "copper_mg": 0.13,
+        "manganese_mg": 0.188,
+        "selenium_mcg": 25.9,
+        "vitamin_a_rae_mcg": 0.0,
+        "vitamin_e_mg": 1.5,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.365,
+        "riboflavin_mg": 0.42,
+        "niacin_mg": 7.06,
+        "vitamin_b6_mg": 0.554,
+        "folate_mcg": 10.0,
+        "choline_mg": 97.1,
+        "vitamin_k_mcg": 6.0
+      },
+      "macro_shares": {
+        "protein": 0.2266455287417063,
+        "fat": 0.7424696142328695,
+        "carbs": 0.030884857025424223
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.7730042669965702,
+            -0.6287577564862228
+          ],
+          "tsne": [
+            -5.7422614097595215,
+            -1.294330358505249
+          ],
+          "umap": [
+            10.469856262207031,
+            -1.0545843839645386
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            3.828444612475006,
+            -0.758637843936627
+          ],
+          "tsne": [
+            10.816240310668945,
+            5.820425510406494
+          ],
+          "umap": [
+            7.430195331573486,
+            6.8062663078308105
+          ]
+        }
+      }
+    },
+    {
+      "description": "Eggs, Grade A, Large, egg yolk",
+      "fdc_id": 748236,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 334.0,
+        "protein_g": 16.2,
+        "fat_g": 28.8,
+        "carbs_g": 1.02,
+        "fiber_g": null,
+        "calcium_mg": null,
+        "iron_mg": null,
+        "magnesium_mg": null,
+        "phosphorus_mg": null,
+        "potassium_mg": null,
+        "sodium_mg": null,
+        "zinc_mg": null,
+        "copper_mg": null,
+        "manganese_mg": null,
+        "selenium_mcg": 55.8,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 5.64,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.467,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.19751280175566935,
+        "fat": 0.7900512070226774,
+        "carbs": 0.012435991221653257
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.714821183967271,
+            -0.9428486106037817
+          ],
+          "tsne": [
+            -6.47526216506958,
+            -0.5084429979324341
+          ],
+          "umap": [
+            10.668295860290527,
+            -0.4262329041957855
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.3543572024381627,
+            -1.3153134488706295
+          ],
+          "tsne": [
+            3.617769479751587,
+            3.509084463119507
+          ],
+          "umap": [
+            7.040919780731201,
+            3.57523250579834
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sausage, breakfast sausage, beef, pre-cooked, unprepared",
+      "fdc_id": 746779,
+      "category": "Sausages and Luncheon Meats",
+      "nutrients": {
+        "energy_kcal": 328.0,
+        "protein_g": 13.3,
+        "fat_g": 28.7,
+        "carbs_g": 3.37,
+        "fiber_g": null,
+        "calcium_mg": 35.0,
+        "iron_mg": 1.55,
+        "magnesium_mg": 19.7,
+        "phosphorus_mg": 124.0,
+        "potassium_mg": 263.0,
+        "sodium_mg": 866.0,
+        "zinc_mg": 2.14,
+        "copper_mg": 0.075,
+        "manganese_mg": 0.174,
+        "selenium_mcg": 11.6,
+        "vitamin_a_rae_mcg": 18.0,
+        "vitamin_e_mg": 0.33,
+        "vitamin_c_mg": 19.2,
+        "thiamin_mg": 0.054,
+        "riboflavin_mg": 0.132,
+        "niacin_mg": 2.43,
+        "vitamin_b6_mg": 0.15,
+        "folate_mcg": null,
+        "choline_mg": 38.3,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.16370238168502677,
+        "fat": 0.7948181426549326,
+        "carbs": 0.041479475660040614
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.5717164357625593,
+            -0.44883239242242984
+          ],
+          "tsne": [
+            -5.1176252365112305,
+            -0.8687024712562561
+          ],
+          "umap": [
+            10.167817115783691,
+            -0.5321369767189026
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.9716677686731011,
+            -1.3879254403448247
+          ],
+          "tsne": [
+            6.5369553565979,
+            4.433852672576904
+          ],
+          "umap": [
+            7.0612263679504395,
+            4.808907985687256
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, dry white, queso seco",
+      "fdc_id": 746765,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 326.0,
+        "protein_g": 24.5,
+        "fat_g": 24.3,
+        "carbs_g": 2.07,
+        "fiber_g": null,
+        "calcium_mg": 661.0,
+        "iron_mg": 0.18,
+        "magnesium_mg": 26.7,
+        "phosphorus_mg": 475.0,
+        "potassium_mg": 116.0,
+        "sodium_mg": 1810.0,
+        "zinc_mg": 3.28,
+        "copper_mg": 0.027,
+        "manganese_mg": 0.018,
+        "selenium_mcg": 22.4,
+        "vitamin_a_rae_mcg": 226.0,
+        "vitamin_e_mg": 0.49,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.038,
+        "riboflavin_mg": 0.23,
+        "niacin_mg": 0.083,
+        "vitamin_b6_mg": 0.091,
+        "folate_mcg": null,
+        "choline_mg": 18.4,
+        "vitamin_k_mcg": 1.6
+      },
+      "macro_shares": {
+        "protein": 0.30155701889347036,
+        "fat": 0.6729644901224691,
+        "carbs": 0.025478490984060555
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.7973789399471685,
+            -0.7829976724415552
+          ],
+          "tsne": [
+            -6.324575424194336,
+            -1.2320250272750854
+          ],
+          "umap": [
+            10.526402473449707,
+            -0.9773120284080505
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.9869410443608554,
+            -3.4257644542209404
+          ],
+          "tsne": [
+            1.7300118207931519,
+            7.248315334320068
+          ],
+          "umap": [
+            5.238584518432617,
+            3.7332441806793213
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sausage, Italian, pork, mild, cooked, pan-fried",
+      "fdc_id": 746780,
+      "category": "Sausages and Luncheon Meats",
+      "nutrients": {
+        "energy_kcal": 322.0,
+        "protein_g": 18.2,
+        "fat_g": 26.2,
+        "carbs_g": 2.15,
+        "fiber_g": null,
+        "calcium_mg": 12.0,
+        "iron_mg": 1.29,
+        "magnesium_mg": 18.6,
+        "phosphorus_mg": 145.0,
+        "potassium_mg": 310.0,
+        "sodium_mg": 766.0,
+        "zinc_mg": 2.41,
+        "copper_mg": 0.074,
+        "manganese_mg": 0.033,
+        "selenium_mcg": 20.2,
+        "vitamin_a_rae_mcg": 22.0,
+        "vitamin_e_mg": 0.8,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.31,
+        "riboflavin_mg": 0.242,
+        "niacin_mg": 5.73,
+        "vitamin_b6_mg": 0.343,
+        "folate_mcg": 0.0,
+        "choline_mg": 70.4,
+        "vitamin_k_mcg": 0.0
+      },
+      "macro_shares": {
+        "protein": 0.22950819672131148,
+        "fat": 0.7433795712484237,
+        "carbs": 0.02711223203026482
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.6832114133576854,
+            -0.708520527369717
+          ],
+          "tsne": [
+            -5.906445026397705,
+            -0.7950897812843323
+          ],
+          "umap": [
+            10.40937328338623,
+            -0.7851312756538391
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.014555452546279,
+            -2.1339370898539696
+          ],
+          "tsne": [
+            8.811470985412598,
+            5.8172526359558105
+          ],
+          "umap": [
+            7.03161096572876,
+            6.550653457641602
+          ]
+        }
+      }
+    },
+    {
+      "description": "Frankfurter, beef, unheated",
+      "fdc_id": 323121,
+      "category": "Sausages and Luncheon Meats",
+      "nutrients": {
+        "energy_kcal": 314.0,
+        "protein_g": 11.7,
+        "fat_g": 28.0,
+        "carbs_g": 2.89,
+        "fiber_g": null,
+        "calcium_mg": 15.0,
+        "iron_mg": 1.14,
+        "magnesium_mg": 11.5,
+        "phosphorus_mg": 128.0,
+        "potassium_mg": 343.0,
+        "sodium_mg": 872.0,
+        "zinc_mg": 2.06,
+        "copper_mg": 0.046,
+        "manganese_mg": 0.031,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 3.0,
+        "vitamin_e_mg": 0.51,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.033,
+        "riboflavin_mg": 0.154,
+        "niacin_mg": 2.25,
+        "vitamin_b6_mg": 0.13,
+        "folate_mcg": 0.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.15079262791596854,
+        "fat": 0.8119603041629075,
+        "carbs": 0.03724706792112386
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.4852493319465758,
+            -0.4960377373031954
+          ],
+          "tsne": [
+            -5.216070175170898,
+            -0.5006850361824036
+          ],
+          "umap": [
+            10.306400299072266,
+            -0.45521244406700134
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.29696871135632796,
+            -2.0574343591090996
+          ],
+          "tsne": [
+            7.151615619659424,
+            5.536340713500977
+          ],
+          "umap": [
+            7.234497547149658,
+            4.69995641708374
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, mozzarella, low moisture, part-skim",
+      "fdc_id": 329370,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 298.0,
+        "protein_g": 23.7,
+        "fat_g": 20.4,
+        "carbs_g": 4.44,
+        "fiber_g": null,
+        "calcium_mg": 693.0,
+        "iron_mg": 0.2,
+        "magnesium_mg": 27.2,
+        "phosphorus_mg": 533.0,
+        "potassium_mg": 116.0,
+        "sodium_mg": 699.0,
+        "zinc_mg": 3.62,
+        "copper_mg": 0.035,
+        "manganese_mg": 0.035,
+        "selenium_mcg": 26.7,
+        "vitamin_a_rae_mcg": 203.0,
+        "vitamin_e_mg": 0.51,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.023,
+        "riboflavin_mg": 0.36,
+        "niacin_mg": 0.101,
+        "vitamin_b6_mg": 0.09,
+        "folate_mcg": 26.0,
+        "choline_mg": 13.5,
+        "vitamin_k_mcg": 1.3
+      },
+      "macro_shares": {
+        "protein": 0.320097244732577,
+        "fat": 0.619935170178282,
+        "carbs": 0.05996758508914102
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.6263865787306009,
+            -0.4443547906667499
+          ],
+          "tsne": [
+            -5.260074615478516,
+            -1.9683735370635986
+          ],
+          "umap": [
+            10.051263809204102,
+            -1.2334270477294922
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.1962828768441347,
+            -3.0088196148555815
+          ],
+          "tsne": [
+            1.7140806913375854,
+            7.932048320770264
+          ],
+          "umap": [
+            5.152044773101807,
+            3.9015145301818848
+          ]
+        }
+      }
+    },
+    {
+      "description": "Egg, yolk, raw, frozen, pasteurized",
+      "fdc_id": 329596,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 296.0,
+        "protein_g": 15.6,
+        "fat_g": 25.1,
+        "carbs_g": 0.59,
+        "fiber_g": null,
+        "calcium_mg": 119.0,
+        "iron_mg": 4.13,
+        "magnesium_mg": 11.2,
+        "phosphorus_mg": 443.0,
+        "potassium_mg": 102.0,
+        "sodium_mg": 66.0,
+        "zinc_mg": 2.93,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.068,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.2146838230234638,
+        "fat": 0.7771967246955205,
+        "carbs": 0.008119452281015618
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.5837887715790882,
+            -1.0898162624790586
+          ],
+          "tsne": [
+            -6.555291652679443,
+            -0.03139309585094452
+          ],
+          "umap": [
+            10.570796012878418,
+            -0.12499182671308517
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.0058437552184172,
+            -1.9293753553610953
+          ],
+          "tsne": [
+            4.401458263397217,
+            5.356415748596191
+          ],
+          "umap": [
+            6.553294658660889,
+            3.931037187576294
+          ]
+        }
+      }
+    },
+    {
+      "description": "Onion rings, breaded, par fried, frozen, prepared, heated in oven",
+      "fdc_id": 324317,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 288.0,
+        "protein_g": 4.52,
+        "fat_g": 14.4,
+        "carbs_g": 36.3,
+        "fiber_g": 2.4,
+        "calcium_mg": 28.0,
+        "iron_mg": 1.14,
+        "magnesium_mg": 20.4,
+        "phosphorus_mg": 75.0,
+        "potassium_mg": 135.0,
+        "sodium_mg": 374.0,
+        "zinc_mg": 0.59,
+        "copper_mg": 0.081,
+        "manganese_mg": 0.435,
+        "selenium_mcg": 5.6,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.57,
+        "vitamin_c_mg": 1.6,
+        "thiamin_mg": 0.196,
+        "riboflavin_mg": 0.116,
+        "niacin_mg": 1.57,
+        "vitamin_b6_mg": 0.127,
+        "folate_mcg": 31.0,
+        "choline_mg": 10.7,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.06173176727670035,
+        "fat": 0.44250204862059545,
+        "carbs": 0.4957661841027041
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.6524121684121701,
+            1.109762068837363
+          ],
+          "tsne": [
+            0.5177366137504578,
+            -0.3187306225299835
+          ],
+          "umap": [
+            7.042029857635498,
+            -0.6681463122367859
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.09758215153634606,
+            0.7546936027223862
+          ],
+          "tsne": [
+            2.8298122882843018,
+            -2.0378899574279785
+          ],
+          "umap": [
+            9.1153564453125,
+            3.4234519004821777
+          ]
+        }
+      }
+    },
+    {
+      "description": "Restaurant, Chinese, sweet and sour pork",
+      "fdc_id": 746774,
+      "category": "Restaurant Foods",
+      "nutrients": {
+        "energy_kcal": 260.0,
+        "protein_g": 8.88,
+        "fat_g": 13.6,
+        "carbs_g": 25.5,
+        "fiber_g": 1.0,
+        "calcium_mg": 46.0,
+        "iron_mg": 3.07,
+        "magnesium_mg": 13.0,
+        "phosphorus_mg": 133.0,
+        "potassium_mg": 152.0,
+        "sodium_mg": 304.0,
+        "zinc_mg": 1.07,
+        "copper_mg": 0.06,
+        "manganese_mg": 0.173,
+        "selenium_mcg": 9.7,
+        "vitamin_a_rae_mcg": 29.0,
+        "vitamin_e_mg": 0.89,
+        "vitamin_c_mg": 2.3,
+        "thiamin_mg": 0.235,
+        "riboflavin_mg": 0.103,
+        "niacin_mg": 2.11,
+        "vitamin_b6_mg": 0.17,
+        "folate_mcg": null,
+        "choline_mg": 32.4,
+        "vitamin_k_mcg": 27.8
+      },
+      "macro_shares": {
+        "protein": 0.13665743305632502,
+        "fat": 0.47091412742382266,
+        "carbs": 0.39242843951985223
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.4945923098107492,
+            0.046794066095440866
+          ],
+          "tsne": [
+            0.06358862668275833,
+            -1.8251538276672363
+          ],
+          "umap": [
+            7.222854137420654,
+            -0.15557441115379333
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.5933149686226356,
+            -0.051732095478896824
+          ],
+          "tsne": [
+            3.800544261932373,
+            -1.4576328992843628
+          ],
+          "umap": [
+            8.413684844970703,
+            4.146865367889404
+          ]
+        }
+      }
+    },
+    {
+      "description": "Figs, dried, uncooked",
+      "fdc_id": 746768,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 249.0,
+        "protein_g": 3.3,
+        "fat_g": 0.92,
+        "carbs_g": 63.9,
+        "fiber_g": 9.8,
+        "calcium_mg": 162.0,
+        "iron_mg": 2.03,
+        "magnesium_mg": 67.6,
+        "phosphorus_mg": 67.0,
+        "potassium_mg": 680.0,
+        "sodium_mg": 10.0,
+        "zinc_mg": 0.66,
+        "copper_mg": 0.287,
+        "manganese_mg": 0.51,
+        "selenium_mcg": 0.6,
+        "vitamin_a_rae_mcg": 0.0,
+        "vitamin_e_mg": 0.36,
+        "vitamin_c_mg": 1.2,
+        "thiamin_mg": 0.085,
+        "riboflavin_mg": 0.082,
+        "niacin_mg": 0.619,
+        "vitamin_b6_mg": 0.106,
+        "folate_mcg": 9.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 15.6
+      },
+      "macro_shares": {
+        "protein": 0.047639670853183186,
+        "fat": 0.029883066262451276,
+        "carbs": 0.9224772628843654
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.32447779621361444,
+            3.1817307050234587
+          ],
+          "tsne": [
+            2.8395135402679443,
+            3.1454811096191406
+          ],
+          "umap": [
+            7.873867034912109,
+            -1.1734342575073242
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.7543547118213463,
+            2.9405720834478997
+          ],
+          "tsne": [
+            6.075860500335693,
+            -1.2339462041854858
+          ],
+          "umap": [
+            8.928035736083984,
+            4.059641361236572
+          ]
+        }
+      }
+    },
+    {
+      "description": "Restaurant, Latino, pupusas con frijoles (pupusas, bean)",
+      "fdc_id": 334720,
+      "category": "Restaurant Foods",
+      "nutrients": {
+        "energy_kcal": 229.0,
+        "protein_g": 5.59,
+        "fat_g": 9.01,
+        "carbs_g": 31.5,
+        "fiber_g": 5.8,
+        "calcium_mg": 51.0,
+        "iron_mg": 1.46,
+        "magnesium_mg": 53.6,
+        "phosphorus_mg": 144.0,
+        "potassium_mg": 305.0,
+        "sodium_mg": 305.0,
+        "zinc_mg": 0.94,
+        "copper_mg": 0.141,
+        "manganese_mg": 0.344,
+        "selenium_mcg": 7.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.36,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.077,
+        "riboflavin_mg": 0.03,
+        "niacin_mg": 0.867,
+        "vitamin_b6_mg": 0.172,
+        "folate_mcg": null,
+        "choline_mg": 39.6,
+        "vitamin_k_mcg": 7.4
+      },
+      "macro_shares": {
+        "protein": 0.09745042492917846,
+        "fat": 0.3534103290477228,
+        "carbs": 0.5491392460230987
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.9193200937733637,
+            1.8926775454340152
+          ],
+          "tsne": [
+            1.6424459218978882,
+            2.638993978500366
+          ],
+          "umap": [
+            7.7828450202941895,
+            -0.7106296420097351
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.9112723770441212,
+            0.5139334737743038
+          ],
+          "tsne": [
+            4.9857048988342285,
+            -1.0514283180236816
+          ],
+          "umap": [
+            8.858728408813477,
+            3.939579963684082
+          ]
+        }
+      }
+    },
+    {
+      "description": "Hummus, commercial",
+      "fdc_id": 321358,
+      "category": "Legumes and Legume Products",
+      "nutrients": {
+        "energy_kcal": 229.0,
+        "protein_g": 7.35,
+        "fat_g": 17.1,
+        "carbs_g": 14.9,
+        "fiber_g": 5.4,
+        "calcium_mg": 41.0,
+        "iron_mg": 2.41,
+        "magnesium_mg": 71.1,
+        "phosphorus_mg": 166.0,
+        "potassium_mg": 289.0,
+        "sodium_mg": 438.0,
+        "zinc_mg": 1.38,
+        "copper_mg": 0.348,
+        "manganese_mg": 1.06,
+        "selenium_mcg": 16.2,
+        "vitamin_a_rae_mcg": 1.0,
+        "vitamin_e_mg": 1.74,
+        "vitamin_c_mg": 0.0,
+        "thiamin_mg": 0.15,
+        "riboflavin_mg": 0.115,
+        "niacin_mg": 0.948,
+        "vitamin_b6_mg": 0.143,
+        "folate_mcg": 36.0,
+        "choline_mg": 46.6,
+        "vitamin_k_mcg": 17.2
+      },
+      "macro_shares": {
+        "protein": 0.12103746397694523,
+        "fat": 0.6335940716344175,
+        "carbs": 0.2453684643886373
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.2904003173916658,
+            1.282282167919187
+          ],
+          "tsne": [
+            1.392261028289795,
+            2.716787815093994
+          ],
+          "umap": [
+            7.9073805809021,
+            -0.4958219528198242
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.9392569126931725,
+            1.3878784694084818
+          ],
+          "tsne": [
+            5.793687343597412,
+            -2.174210786819458
+          ],
+          "umap": [
+            8.859145164489746,
+            4.414786338806152
+          ]
+        }
+      }
+    },
+    {
+      "description": "Turkey, ground, 93% lean, 7% fat, pan-broiled crumbles",
+      "fdc_id": 746785,
+      "category": "Poultry Products",
+      "nutrients": {
+        "energy_kcal": 220.0,
+        "protein_g": 27.1,
+        "fat_g": 11.6,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 31.0,
+        "iron_mg": 1.56,
+        "magnesium_mg": 29.1,
+        "phosphorus_mg": 259.0,
+        "potassium_mg": 304.0,
+        "sodium_mg": 90.0,
+        "zinc_mg": 3.77,
+        "copper_mg": 0.166,
+        "manganese_mg": 0.01,
+        "selenium_mcg": 28.4,
+        "vitamin_a_rae_mcg": 30.0,
+        "vitamin_e_mg": 0.18,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.088,
+        "riboflavin_mg": 0.262,
+        "niacin_mg": 8.09,
+        "vitamin_b6_mg": 0.497,
+        "folate_mcg": null,
+        "choline_mg": 78.7,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.5093984962406015,
+        "fat": 0.4906015037593984,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.3757595368378237,
+            -1.4901402419708165
+          ],
+          "tsne": [
+            -7.54933500289917,
+            1.828406810760498
+          ],
+          "umap": [
+            8.588930130004883,
+            3.015798568725586
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.6953430271723477,
+            -1.9975252259769756
+          ],
+          "tsne": [
+            10.112038612365723,
+            4.821925163269043
+          ],
+          "umap": [
+            7.19911527633667,
+            7.059242248535156
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beef, short loin, t-bone steak, bone-in, separable lean only, trimmed to 1/8\" fat, choice, cooked, grilled",
+      "fdc_id": 746763,
+      "category": "Beef Products",
+      "nutrients": {
+        "energy_kcal": 219.0,
+        "protein_g": 27.3,
+        "fat_g": 11.4,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 19.0,
+        "iron_mg": 3.53,
+        "magnesium_mg": 20.0,
+        "phosphorus_mg": 211.0,
+        "potassium_mg": 283.0,
+        "sodium_mg": 67.0,
+        "zinc_mg": 4.69,
+        "copper_mg": 0.078,
+        "manganese_mg": 0.003,
+        "selenium_mcg": 29.7,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.27,
+        "niacin_mg": 6.37,
+        "vitamin_b6_mg": 0.753,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.5155807365439093,
+        "fat": 0.48441926345609065,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.3695809780761552,
+            -1.491434852812764
+          ],
+          "tsne": [
+            -7.606363296508789,
+            1.8995435237884521
+          ],
+          "umap": [
+            8.493082046508789,
+            3.111339807510376
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.597779353960855,
+            -1.920194711367978
+          ],
+          "tsne": [
+            10.989203453063965,
+            2.5827949047088623
+          ],
+          "umap": [
+            6.7126288414001465,
+            7.499068737030029
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beef, loin, tenderloin roast, separable lean only, boneless, trimmed to 0\" fat, select, cooked, roasted",
+      "fdc_id": 746758,
+      "category": "Beef Products",
+      "nutrients": {
+        "energy_kcal": 176.0,
+        "protein_g": 27.7,
+        "fat_g": 6.36,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 13.0,
+        "iron_mg": 3.04,
+        "magnesium_mg": 13.7,
+        "phosphorus_mg": 259.0,
+        "potassium_mg": 352.0,
+        "sodium_mg": 54.0,
+        "zinc_mg": 3.7,
+        "copper_mg": 0.097,
+        "manganese_mg": 0.008,
+        "selenium_mcg": 25.4,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.4,
+        "niacin_mg": 5.76,
+        "vitamin_b6_mg": 0.67,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.6593668174244228,
+        "fat": 0.3406331825755773,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            1.023230392424607,
+            -1.4966743713614346
+          ],
+          "tsne": [
+            -7.735324382781982,
+            2.844982862472534
+          ],
+          "umap": [
+            7.956364631652832,
+            3.1498053073883057
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            2.31004048336815,
+            -1.7223889602706435
+          ],
+          "tsne": [
+            10.982035636901855,
+            3.129673719406128
+          ],
+          "umap": [
+            6.984297275543213,
+            7.500591278076172
+          ]
+        }
+      }
+    },
+    {
+      "description": "Restaurant, Latino, tamale, pork",
+      "fdc_id": 334628,
+      "category": "Restaurant Foods",
+      "nutrients": {
+        "energy_kcal": 174.0,
+        "protein_g": 7.38,
+        "fat_g": 9.04,
+        "carbs_g": 15.8,
+        "fiber_g": 2.4,
+        "calcium_mg": 75.0,
+        "iron_mg": 0.87,
+        "magnesium_mg": 26.2,
+        "phosphorus_mg": 120.0,
+        "potassium_mg": 152.0,
+        "sodium_mg": 473.0,
+        "zinc_mg": 1.2,
+        "copper_mg": 0.05,
+        "manganese_mg": 0.186,
+        "selenium_mcg": 9.8,
+        "vitamin_a_rae_mcg": 12.0,
+        "vitamin_e_mg": 0.53,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.04,
+        "riboflavin_mg": 0.05,
+        "niacin_mg": 1.29,
+        "vitamin_b6_mg": 0.132,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": 5.1
+      },
+      "macro_shares": {
+        "protein": 0.16957720588235295,
+        "fat": 0.46737132352941174,
+        "carbs": 0.36305147058823534
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.424727706711213,
+            0.46685090705302185
+          ],
+          "tsne": [
+            -0.378248393535614,
+            -0.7445847988128662
+          ],
+          "umap": [
+            7.033745288848877,
+            -0.31170400977134705
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.08481260531475472,
+            -0.47288719619254543
+          ],
+          "tsne": [
+            3.253093719482422,
+            -0.553770124912262
+          ],
+          "umap": [
+            8.314640998840332,
+            3.811980962753296
+          ]
+        }
+      }
+    },
+    {
+      "description": "Restaurant, Chinese, fried rice, without meat",
+      "fdc_id": 334536,
+      "category": "Restaurant Foods",
+      "nutrients": {
+        "energy_kcal": 174.0,
+        "protein_g": 3.84,
+        "fat_g": 3.19,
+        "carbs_g": 32.5,
+        "fiber_g": null,
+        "calcium_mg": 11.0,
+        "iron_mg": 0.46,
+        "magnesium_mg": 9.7,
+        "phosphorus_mg": 44.0,
+        "potassium_mg": 69.0,
+        "sodium_mg": 361.0,
+        "zinc_mg": 0.69,
+        "copper_mg": 0.086,
+        "manganese_mg": 0.428,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 22.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": 5.5,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.08824036307232722,
+        "fat": 0.16493364738323663,
+        "carbs": 0.746825989544436
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.2846904585649788,
+            1.043417440487502
+          ],
+          "tsne": [
+            2.306788682937622,
+            -1.1916358470916748
+          ],
+          "umap": [
+            6.615087032318115,
+            -1.1377737522125244
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.4626933912655757,
+            0.5173066558249484
+          ],
+          "tsne": [
+            1.6278338432312012,
+            -2.160226821899414
+          ],
+          "umap": [
+            9.377340316772461,
+            2.703237771987915
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sausage, turkey, breakfast links, mild, raw",
+      "fdc_id": 746783,
+      "category": "Sausages and Luncheon Meats",
+      "nutrients": {
+        "energy_kcal": 169.0,
+        "protein_g": 16.7,
+        "fat_g": 10.4,
+        "carbs_g": 0.93,
+        "fiber_g": null,
+        "calcium_mg": 32.0,
+        "iron_mg": 1.17,
+        "magnesium_mg": 18.9,
+        "phosphorus_mg": 178.0,
+        "potassium_mg": 310.0,
+        "sodium_mg": 599.0,
+        "zinc_mg": 2.58,
+        "copper_mg": 0.07,
+        "manganese_mg": 0.035,
+        "selenium_mcg": 12.5,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.24,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.047,
+        "riboflavin_mg": 0.296,
+        "niacin_mg": 5.02,
+        "vitamin_b6_mg": 0.335,
+        "folate_mcg": null,
+        "choline_mg": 59.6,
+        "vitamin_k_mcg": 0.4
+      },
+      "macro_shares": {
+        "protein": 0.4070192542042408,
+        "fat": 0.570314404094565,
+        "carbs": 0.022666341701194248
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.9227914663226918,
+            -1.041903701967456
+          ],
+          "tsne": [
+            -6.497353553771973,
+            1.9160093069076538
+          ],
+          "umap": [
+            8.43144702911377,
+            2.456106424331665
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.6033159197824551,
+            -2.0165247930010253
+          ],
+          "tsne": [
+            9.162940979003906,
+            4.872603893280029
+          ],
+          "umap": [
+            6.956885814666748,
+            6.606067180633545
+          ]
+        }
+      }
+    },
+    {
+      "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, cooked, braised",
+      "fdc_id": 331960,
+      "category": "Poultry Products",
+      "nutrients": {
+        "energy_kcal": 166.0,
+        "protein_g": 32.1,
+        "fat_g": 3.24,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 6.0,
+        "iron_mg": 0.49,
+        "magnesium_mg": 32.0,
+        "phosphorus_mg": 241.0,
+        "potassium_mg": 343.0,
+        "sodium_mg": 47.0,
+        "zinc_mg": 0.96,
+        "copper_mg": 0.044,
+        "manganese_mg": 0.012,
+        "selenium_mcg": 31.9,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.33,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.098,
+        "riboflavin_mg": 0.187,
+        "niacin_mg": 9.45,
+        "vitamin_b6_mg": 0.921,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.814927646610815,
+        "fat": 0.1850723533891851,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.8166745590214294,
+            -1.4947824545425528
+          ],
+          "tsne": [
+            -7.644519329071045,
+            3.8123068809509277
+          ],
+          "umap": [
+            7.6674723625183105,
+            3.0811727046966553
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.5151595837817182,
+            -1.2950992568111108
+          ],
+          "tsne": [
+            9.920042037963867,
+            1.7112064361572266
+          ],
+          "umap": [
+            6.594307899475098,
+            7.732082366943359
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, ricotta, whole milk",
+      "fdc_id": 746766,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 157.0,
+        "protein_g": 7.81,
+        "fat_g": 11.0,
+        "carbs_g": 6.86,
+        "fiber_g": null,
+        "calcium_mg": 224.0,
+        "iron_mg": 0.1,
+        "magnesium_mg": 19.7,
+        "phosphorus_mg": 162.0,
+        "potassium_mg": 230.0,
+        "sodium_mg": 105.0,
+        "zinc_mg": 0.56,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": 5.5,
+        "vitamin_a_rae_mcg": 127.0,
+        "vitamin_e_mg": 0.27,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.043,
+        "riboflavin_mg": 0.327,
+        "niacin_mg": 0.168,
+        "vitamin_b6_mg": 0.099,
+        "folate_mcg": 4.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 0.6
+      },
+      "macro_shares": {
+        "protein": 0.19812278031456113,
+        "fat": 0.6278538812785388,
+        "carbs": 0.17402333840690004
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.4892972239360079,
+            -0.06960619174126416
+          ],
+          "tsne": [
+            -1.0843226909637451,
+            -0.8077539205551147
+          ],
+          "umap": [
+            7.414384365081787,
+            0.3762851357460022
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.7665700661995182,
+            -1.7678543980817891
+          ],
+          "tsne": [
+            -1.098020076751709,
+            3.895827293395996
+          ],
+          "umap": [
+            7.106586456298828,
+            2.0656321048736572
+          ]
+        }
+      }
+    },
+    {
+      "description": "Chicken, broilers or fryers, drumstick, meat only, cooked, braised",
+      "fdc_id": 331897,
+      "category": "Poultry Products",
+      "nutrients": {
+        "energy_kcal": 156.0,
+        "protein_g": 23.9,
+        "fat_g": 5.95,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 12.0,
+        "iron_mg": 0.94,
+        "magnesium_mg": 22.4,
+        "phosphorus_mg": 184.0,
+        "potassium_mg": 239.0,
+        "sodium_mg": 117.0,
+        "zinc_mg": 2.54,
+        "copper_mg": 0.063,
+        "manganese_mg": 0.018,
+        "selenium_mcg": 27.9,
+        "vitamin_a_rae_mcg": 7.0,
+        "vitamin_e_mg": 0.17,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.088,
+        "riboflavin_mg": 0.18,
+        "niacin_mg": 5.05,
+        "vitamin_b6_mg": 0.372,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.6409654710023466,
+        "fat": 0.35903452899765337,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.8609633785871978,
+            -1.483964156024199
+          ],
+          "tsne": [
+            -7.399515628814697,
+            3.0847225189208984
+          ],
+          "umap": [
+            8.021259307861328,
+            2.878920078277588
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.1314566634210754,
+            -1.5034930542276193
+          ],
+          "tsne": [
+            8.73367977142334,
+            3.0468130111694336
+          ],
+          "umap": [
+            7.208283424377441,
+            7.676032066345215
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beef, loin, top loin steak, boneless, lip-on, separable lean only, trimmed to 1/8\" fat, choice, raw",
+      "fdc_id": 746759,
+      "category": "Beef Products",
+      "nutrients": {
+        "energy_kcal": 155.0,
+        "protein_g": 22.8,
+        "fat_g": 6.39,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 15.0,
+        "iron_mg": 1.9,
+        "magnesium_mg": 11.3,
+        "phosphorus_mg": 206.0,
+        "potassium_mg": 282.0,
+        "sodium_mg": 45.0,
+        "zinc_mg": 3.76,
+        "copper_mg": 0.043,
+        "manganese_mg": 0.002,
+        "selenium_mcg": 21.3,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.25,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.053,
+        "riboflavin_mg": 0.202,
+        "niacin_mg": 6.88,
+        "vitamin_b6_mg": 0.575,
+        "folate_mcg": null,
+        "choline_mg": 56.3,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.6132741577567077,
+        "fat": 0.38672584224329226,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.86242863415663,
+            -1.4799604078518045
+          ],
+          "tsne": [
+            -7.023200511932373,
+            2.8511438369750977
+          ],
+          "umap": [
+            8.174071311950684,
+            2.9501712322235107
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.7225050423146564,
+            -1.8509724689330083
+          ],
+          "tsne": [
+            9.936487197875977,
+            3.9639394283294678
+          ],
+          "umap": [
+            6.9718146324157715,
+            7.159521579742432
+          ]
+        }
+      }
+    },
+    {
+      "description": "Egg, whole, raw, frozen, pasteurized",
+      "fdc_id": 323604,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 150.0,
+        "protein_g": 12.3,
+        "fat_g": 10.3,
+        "carbs_g": 0.91,
+        "fiber_g": null,
+        "calcium_mg": 55.0,
+        "iron_mg": 1.77,
+        "magnesium_mg": 11.2,
+        "phosphorus_mg": 189.0,
+        "potassium_mg": 117.0,
+        "sodium_mg": 121.0,
+        "zinc_mg": 1.2,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.3380513948055517,
+        "fat": 0.6369382987494846,
+        "carbs": 0.025010306444963583
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.7134843351289337,
+            -1.0045865262728741
+          ],
+          "tsne": [
+            -6.2201151847839355,
+            2.0472872257232666
+          ],
+          "umap": [
+            8.520185470581055,
+            2.5574417114257812
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.1829884187041487,
+            -1.4869409717333346
+          ],
+          "tsne": [
+            4.237856864929199,
+            4.115775108337402
+          ],
+          "umap": [
+            7.15745210647583,
+            3.5285565853118896
+          ]
+        }
+      }
+    },
+    {
+      "description": "Eggs, Grade A, Large, egg whole",
+      "fdc_id": 748967,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 148.0,
+        "protein_g": 12.4,
+        "fat_g": 9.96,
+        "carbs_g": 0.96,
+        "fiber_g": 0.0,
+        "calcium_mg": 48.0,
+        "iron_mg": 1.67,
+        "magnesium_mg": 11.4,
+        "phosphorus_mg": 184.0,
+        "potassium_mg": 132.0,
+        "sodium_mg": 129.0,
+        "zinc_mg": 1.24,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": 31.1,
+        "vitamin_a_rae_mcg": 180.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.077,
+        "riboflavin_mg": 0.419,
+        "niacin_mg": 0.0,
+        "vitamin_b6_mg": 0.063,
+        "folate_mcg": 71.0,
+        "choline_mg": 335.0,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.3466592116298574,
+        "fat": 0.6265026558568634,
+        "carbs": 0.02683813251327928
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.15424532855233228,
+            -2.574469076112731
+          ],
+          "tsne": [
+            0.21526630222797394,
+            -3.7609081268310547
+          ],
+          "umap": [
+            8.000431060791016,
+            1.613782525062561
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.3384744528668758,
+            -2.4106064315455535
+          ],
+          "tsne": [
+            8.93880844116211,
+            7.734233856201172
+          ],
+          "umap": [
+            7.115715980529785,
+            6.1379523277282715
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beef, short loin, porterhouse steak, separable lean only, trimmed to 1/8\" fat, select, raw",
+      "fdc_id": 746762,
+      "category": "Beef Products",
+      "nutrients": {
+        "energy_kcal": 145.0,
+        "protein_g": 22.7,
+        "fat_g": 5.32,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 19.0,
+        "iron_mg": 2.26,
+        "magnesium_mg": 10.7,
+        "phosphorus_mg": 200.0,
+        "potassium_mg": 266.0,
+        "sodium_mg": 43.0,
+        "zinc_mg": 3.52,
+        "copper_mg": 0.075,
+        "manganese_mg": 0.003,
+        "selenium_mcg": 21.4,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.23,
+        "niacin_mg": 5.32,
+        "vitamin_b6_mg": 0.751,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.6547447360830689,
+        "fat": 0.34525526391693107,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.7539031739983763,
+            -1.4797284009102827
+          ],
+          "tsne": [
+            -6.959947109222412,
+            3.2889621257781982
+          ],
+          "umap": [
+            7.895127296447754,
+            2.706756353378296
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.6635906616866951,
+            -1.67683022733166
+          ],
+          "tsne": [
+            10.287681579589844,
+            2.7979257106781006
+          ],
+          "umap": [
+            6.431922912597656,
+            7.445910453796387
+          ]
+        }
+      }
+    },
+    {
+      "description": "Garlic, raw",
+      "fdc_id": 1104647,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 143.0,
+        "protein_g": 6.62,
+        "fat_g": 0.38,
+        "carbs_g": 28.2,
+        "fiber_g": 2.7,
+        "calcium_mg": null,
+        "iron_mg": null,
+        "magnesium_mg": null,
+        "phosphorus_mg": null,
+        "potassium_mg": null,
+        "sodium_mg": null,
+        "zinc_mg": null,
+        "copper_mg": null,
+        "manganese_mg": null,
+        "selenium_mcg": 9.8,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 10.0,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.18556412053258586,
+        "fat": 0.02396636299929923,
+        "carbs": 0.7904695164681149
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.5752997630640938,
+            1.0606079764139047
+          ],
+          "tsne": [
+            3.2437615394592285,
+            -1.1629780530929565
+          ],
+          "umap": [
+            6.417940616607666,
+            -1.5670660734176636
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.8833277850147413,
+            0.39644918116717076
+          ],
+          "tsne": [
+            1.0762338638305664,
+            -0.8935984969139099
+          ],
+          "umap": [
+            8.817792892456055,
+            2.732159376144409
+          ]
+        }
+      }
+    },
+    {
+      "description": "Olives, green, Manzanilla, stuffed with pimiento",
+      "fdc_id": 332791,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 130.0,
+        "protein_g": 1.15,
+        "fat_g": 12.9,
+        "carbs_g": 4.96,
+        "fiber_g": 4.0,
+        "calcium_mg": 121.0,
+        "iron_mg": 0.31,
+        "magnesium_mg": 12.4,
+        "phosphorus_mg": 7.0,
+        "potassium_mg": 43.0,
+        "sodium_mg": 1620.0,
+        "zinc_mg": 0.09,
+        "copper_mg": 0.107,
+        "manganese_mg": 0.047,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 25.0,
+        "vitamin_e_mg": 3.78,
+        "vitamin_c_mg": 0.0,
+        "thiamin_mg": 0.041,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 0.103,
+        "vitamin_b6_mg": 0.0,
+        "folate_mcg": 0.0,
+        "choline_mg": 1.6,
+        "vitamin_k_mcg": 16.6
+      },
+      "macro_shares": {
+        "protein": 0.032730895118827374,
+        "fat": 0.8260993311512737,
+        "carbs": 0.14116977372989895
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.07376487913442793,
+            0.6048237930224147
+          ],
+          "tsne": [
+            1.411719560623169,
+            -6.397701263427734
+          ],
+          "umap": [
+            6.359537601470947,
+            0.26553699374198914
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.473726493935373,
+            -0.6166993428380729
+          ],
+          "tsne": [
+            -4.991361618041992,
+            1.6752698421478271
+          ],
+          "umap": [
+            9.249424934387207,
+            2.2403573989868164
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beef, round, top round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+      "fdc_id": 746761,
+      "category": "Beef Products",
+      "nutrients": {
+        "energy_kcal": 123.0,
+        "protein_g": 23.7,
+        "fat_g": 2.41,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 13.0,
+        "iron_mg": 2.34,
+        "magnesium_mg": 11.9,
+        "phosphorus_mg": 220.0,
+        "potassium_mg": 316.0,
+        "sodium_mg": 55.0,
+        "zinc_mg": 3.54,
+        "copper_mg": 0.047,
+        "manganese_mg": 0.003,
+        "selenium_mcg": 22.7,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.21,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.064,
+        "riboflavin_mg": 0.25,
+        "niacin_mg": 6.16,
+        "vitamin_b6_mg": 0.626,
+        "folate_mcg": null,
+        "choline_mg": 64.1,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.8138037599793974,
+        "fat": 0.18619624002060264,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.4096026778669576,
+            -1.4709495670714012
+          ],
+          "tsne": [
+            -7.041121006011963,
+            4.350218296051025
+          ],
+          "umap": [
+            7.411177158355713,
+            2.780532121658325
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.756845556646526,
+            -1.719175290615591
+          ],
+          "tsne": [
+            10.59949779510498,
+            4.10386323928833
+          ],
+          "umap": [
+            7.059645652770996,
+            7.204902648925781
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beef, round, eye of round roast, boneless, separable lean only, trimmed to 0\" fat, select, raw",
+      "fdc_id": 746760,
+      "category": "Beef Products",
+      "nutrients": {
+        "energy_kcal": 122.0,
+        "protein_g": 23.4,
+        "fat_g": 2.48,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 13.0,
+        "iron_mg": 1.37,
+        "magnesium_mg": 11.4,
+        "phosphorus_mg": 222.0,
+        "potassium_mg": 312.0,
+        "sodium_mg": 50.0,
+        "zinc_mg": 3.38,
+        "copper_mg": 0.035,
+        "manganese_mg": 0.002,
+        "selenium_mcg": 22.2,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.185,
+        "niacin_mg": 6.58,
+        "vitamin_b6_mg": 0.638,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.8074534161490684,
+        "fat": 0.1925465838509317,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.4080147745180921,
+            -1.471620355386637
+          ],
+          "tsne": [
+            -6.88948392868042,
+            4.2554850578308105
+          ],
+          "umap": [
+            7.257665157318115,
+            2.982238292694092
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            1.2642275622689554,
+            -1.5946349987483701
+          ],
+          "tsne": [
+            9.687545776367188,
+            2.7461020946502686
+          ],
+          "umap": [
+            6.815378189086914,
+            7.496978282928467
+          ]
+        }
+      }
+    },
+    {
+      "description": "Ham, sliced, restaurant",
+      "fdc_id": 746952,
+      "category": "Pork Products",
+      "nutrients": {
+        "energy_kcal": 121.0,
+        "protein_g": 19.6,
+        "fat_g": 3.68,
+        "carbs_g": 2.36,
+        "fiber_g": null,
+        "calcium_mg": 6.0,
+        "iron_mg": 0.86,
+        "magnesium_mg": 20.3,
+        "phosphorus_mg": 246.0,
+        "potassium_mg": 484.0,
+        "sodium_mg": 1030.0,
+        "zinc_mg": 1.76,
+        "copper_mg": 0.041,
+        "manganese_mg": 0.015,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.6481481481481481,
+        "fat": 0.27380952380952384,
+        "carbs": 0.07804232804232804
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.3860019653921568,
+            -0.7473928887889335
+          ],
+          "tsne": [
+            -5.519857406616211,
+            3.5612776279449463
+          ],
+          "umap": [
+            7.276014804840088,
+            2.3864424228668213
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.165319827126266,
+            -1.3420194936734622
+          ],
+          "tsne": [
+            5.26190710067749,
+            3.014131784439087
+          ],
+          "umap": [
+            7.41401481628418,
+            4.087987899780273
+          ]
+        }
+      }
+    },
+    {
+      "description": "Ketchup, restaurant",
+      "fdc_id": 747693,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 117.0,
+        "protein_g": 1.11,
+        "fat_g": 0.55,
+        "carbs_g": 26.8,
+        "fiber_g": null,
+        "calcium_mg": 14.0,
+        "iron_mg": 0.43,
+        "magnesium_mg": 13.5,
+        "phosphorus_mg": 25.0,
+        "potassium_mg": 249.0,
+        "sodium_mg": 949.0,
+        "zinc_mg": 0.16,
+        "copper_mg": 0.066,
+        "manganese_mg": 0.086,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.0380821682820139,
+        "fat": 0.042456471395488464,
+        "carbs": 0.9194613603224976
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.338909167222082,
+            1.1356515535299583
+          ],
+          "tsne": [
+            5.508885860443115,
+            -3.950241804122925
+          ],
+          "umap": [
+            4.515347480773926,
+            -0.8149441480636597
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.7722006414947955,
+            0.5147739861399115
+          ],
+          "tsne": [
+            -0.2905363142490387,
+            -1.2724697589874268
+          ],
+          "umap": [
+            9.436326026916504,
+            2.012897253036499
+          ]
+        }
+      }
+    },
+    {
+      "description": "Ham, sliced, pre-packaged, deli meat (96%fat free, water added)",
+      "fdc_id": 332397,
+      "category": "Sausages and Luncheon Meats",
+      "nutrients": {
+        "energy_kcal": 106.0,
+        "protein_g": 16.7,
+        "fat_g": 3.73,
+        "carbs_g": 0.27,
+        "fiber_g": null,
+        "calcium_mg": 5.0,
+        "iron_mg": 0.58,
+        "magnesium_mg": 18.8,
+        "phosphorus_mg": 261.0,
+        "potassium_mg": 425.0,
+        "sodium_mg": 1040.0,
+        "zinc_mg": 1.52,
+        "copper_mg": 0.05,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.6584524396254313,
+        "fat": 0.33090192212912767,
+        "carbs": 0.010645638245441106
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            0.2952006128402491,
+            -1.312223998210375
+          ],
+          "tsne": [
+            -6.36684513092041,
+            3.8296427726745605
+          ],
+          "umap": [
+            7.158884048461914,
+            2.8739120960235596
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.08692340664159214,
+            -1.5957915200597679
+          ],
+          "tsne": [
+            5.350193977355957,
+            2.8868277072906494
+          ],
+          "umap": [
+            7.561141014099121,
+            3.8107948303222656
+          ]
+        }
+      }
+    },
+    {
+      "description": "Bananas, ripe and slightly ripe, raw",
+      "fdc_id": 1105314,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 97.0,
+        "protein_g": 0.74,
+        "fat_g": 0.29,
+        "carbs_g": 23.0,
+        "fiber_g": 1.7,
+        "calcium_mg": 5.0,
+        "iron_mg": 0.0,
+        "magnesium_mg": 28.0,
+        "phosphorus_mg": 22.0,
+        "potassium_mg": 326.0,
+        "sodium_mg": 0.0,
+        "zinc_mg": 0.16,
+        "copper_mg": 0.101,
+        "manganese_mg": 0.258,
+        "selenium_mcg": 0.0,
+        "vitamin_a_rae_mcg": 1.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 12.3,
+        "thiamin_mg": 0.056,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 0.662,
+        "vitamin_b6_mg": 0.209,
+        "folate_mcg": 14.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 0.1
+      },
+      "macro_shares": {
+        "protein": 0.030337193809572616,
+        "fat": 0.026750025622629906,
+        "carbs": 0.9429127805677976
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.7535157005181554,
+            0.804880353994108
+          ],
+          "tsne": [
+            6.137608051300049,
+            -4.37508487701416
+          ],
+          "umap": [
+            4.109689235687256,
+            -0.7963945269584656
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.6880212024078967,
+            2.672046981753831
+          ],
+          "tsne": [
+            -6.646056175231934,
+            -4.017672061920166
+          ],
+          "umap": [
+            11.968565940856934,
+            1.8463083505630493
+          ]
+        }
+      }
+    },
+    {
+      "description": "Fish, tuna, light, canned in water, drained solids",
+      "fdc_id": 334194,
+      "category": "Finfish and Shellfish Products",
+      "nutrients": {
+        "energy_kcal": 90.0,
+        "protein_g": 19.0,
+        "fat_g": 0.94,
+        "carbs_g": 0.08,
+        "fiber_g": null,
+        "calcium_mg": 18.0,
+        "iron_mg": 1.67,
+        "magnesium_mg": 22.7,
+        "phosphorus_mg": 137.0,
+        "potassium_mg": 176.0,
+        "sodium_mg": 219.0,
+        "zinc_mg": 0.66,
+        "copper_mg": 0.048,
+        "manganese_mg": 0.019,
+        "selenium_mcg": 67.8,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.03,
+        "riboflavin_mg": 0.082,
+        "niacin_mg": 9.92,
+        "vitamin_b6_mg": 0.32,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.8964378391129985,
+        "fat": 0.09978768577494693,
+        "carbs": 0.0037744751120547307
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.12101773482799266,
+            -1.3933033669281665
+          ],
+          "tsne": [
+            -6.278929233551025,
+            5.081371784210205
+          ],
+          "umap": [
+            6.693860054016113,
+            2.9116876125335693
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.5078040380616028,
+            -1.2130987707197531
+          ],
+          "tsne": [
+            8.051085472106934,
+            2.0890650749206543
+          ],
+          "umap": [
+            6.484076976776123,
+            7.2472028732299805
+          ]
+        }
+      }
+    },
+    {
+      "description": "Bananas, overripe, raw",
+      "fdc_id": 1105073,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 85.0,
+        "protein_g": 0.73,
+        "fat_g": 0.22,
+        "carbs_g": 20.1,
+        "fiber_g": 1.7,
+        "calcium_mg": null,
+        "iron_mg": null,
+        "magnesium_mg": null,
+        "phosphorus_mg": null,
+        "potassium_mg": null,
+        "sodium_mg": null,
+        "zinc_mg": null,
+        "copper_mg": null,
+        "manganese_mg": null,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 1.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 9.7,
+        "thiamin_mg": 0.04,
+        "riboflavin_mg": 0.0,
+        "niacin_mg": 0.57,
+        "vitamin_b6_mg": 0.234,
+        "folate_mcg": 25.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 0.2
+      },
+      "macro_shares": {
+        "protein": 0.03423212192262602,
+        "fat": 0.023212192262602575,
+        "carbs": 0.9425556858147713
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.8481311226931298,
+            0.7065042274734509
+          ],
+          "tsne": [
+            6.324822902679443,
+            -4.683841228485107
+          ],
+          "umap": [
+            3.9074816703796387,
+            -0.6453591585159302
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.4837729997533475,
+            0.7258073143100071
+          ],
+          "tsne": [
+            -0.1286190152168274,
+            -2.577256202697754
+          ],
+          "umap": [
+            8.750495910644531,
+            2.176140785217285
+          ]
+        }
+      }
+    },
+    {
+      "description": "Cheese, cottage, lowfat, 2% milkfat",
+      "fdc_id": 328841,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 84.0,
+        "protein_g": 11.0,
+        "fat_g": 2.3,
+        "carbs_g": 4.31,
+        "fiber_g": null,
+        "calcium_mg": 103.0,
+        "iron_mg": 0.13,
+        "magnesium_mg": 8.9,
+        "phosphorus_mg": 148.0,
+        "potassium_mg": 120.0,
+        "sodium_mg": 321.0,
+        "zinc_mg": 0.61,
+        "copper_mg": 0.03,
+        "manganese_mg": 0.015,
+        "selenium_mcg": 14.6,
+        "vitamin_a_rae_mcg": 69.0,
+        "vitamin_e_mg": 0.08,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.02,
+        "riboflavin_mg": 0.234,
+        "niacin_mg": 0.09,
+        "vitamin_b6_mg": 0.057,
+        "folate_mcg": 10.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.5369782767878936,
+        "fat": 0.25262387112521356,
+        "carbs": 0.21039785208689282
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.26003934106507554,
+            -0.39740075753454496
+          ],
+          "tsne": [
+            -4.319953918457031,
+            4.346807479858398
+          ],
+          "umap": [
+            5.926210880279541,
+            1.948351263999939
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.4682676847025822,
+            -1.6612858029104023
+          ],
+          "tsne": [
+            -0.6420336365699768,
+            2.8305344581604004
+          ],
+          "umap": [
+            7.429365634918213,
+            2.46986985206604
+          ]
+        }
+      }
+    },
+    {
+      "description": "Yogurt, Greek, strawberry, nonfat",
+      "fdc_id": 330415,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 83.0,
+        "protein_g": 8.06,
+        "fat_g": 0.15,
+        "carbs_g": 12.2,
+        "fiber_g": 0.6,
+        "calcium_mg": 97.0,
+        "iron_mg": 0.09,
+        "magnesium_mg": 10.4,
+        "phosphorus_mg": 113.0,
+        "potassium_mg": 133.0,
+        "sodium_mg": 32.0,
+        "zinc_mg": 0.46,
+        "copper_mg": 0.02,
+        "manganese_mg": 0.034,
+        "selenium_mcg": 9.8,
+        "vitamin_a_rae_mcg": 0.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 0.2,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.25,
+        "niacin_mg": 0.208,
+        "vitamin_b6_mg": 0.05,
+        "folate_mcg": 20.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.39130962495448485,
+        "fat": 0.016385483675203302,
+        "carbs": 0.592304891370312
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.4310288834409437,
+            -0.6629048858411168
+          ],
+          "tsne": [
+            1.9956903457641602,
+            -4.118594169616699
+          ],
+          "umap": [
+            3.3201417922973633,
+            -1.0947848558425903
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.5995805783873809,
+            -0.057575847561684275
+          ],
+          "tsne": [
+            0.8732206225395203,
+            1.9707733392715454
+          ],
+          "umap": [
+            8.140625953674316,
+            2.453021764755249
+          ]
+        }
+      }
+    },
+    {
+      "description": "Fish, haddock, raw",
+      "fdc_id": 333374,
+      "category": "Finfish and Shellfish Products",
+      "nutrients": {
+        "energy_kcal": 74.0,
+        "protein_g": 16.3,
+        "fat_g": 0.45,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 11.0,
+        "iron_mg": 0.17,
+        "magnesium_mg": 21.1,
+        "phosphorus_mg": 227.0,
+        "potassium_mg": 286.0,
+        "sodium_mg": 213.0,
+        "zinc_mg": 0.32,
+        "copper_mg": 0.021,
+        "manganese_mg": 0.011,
+        "selenium_mcg": 25.9,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.45,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.02,
+        "riboflavin_mg": 0.057,
+        "niacin_mg": 3.36,
+        "vitamin_b6_mg": 0.281,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.9415162454873647,
+        "fat": 0.05848375451263538,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.4252154260420988,
+            -1.4205299871637183
+          ],
+          "tsne": [
+            -5.953135967254639,
+            5.5367751121521
+          ],
+          "umap": [
+            6.417728424072266,
+            2.843440055847168
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.5987599442102033,
+            -1.2319464428184879
+          ],
+          "tsne": [
+            6.940366744995117,
+            2.0621461868286133
+          ],
+          "umap": [
+            7.645523548126221,
+            4.135172367095947
+          ]
+        }
+      }
+    },
+    {
+      "description": "Yogurt, Greek, plain, nonfat",
+      "fdc_id": 330137,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 61.0,
+        "protein_g": 10.3,
+        "fat_g": 0.37,
+        "carbs_g": 3.64,
+        "fiber_g": null,
+        "calcium_mg": 111.0,
+        "iron_mg": 0.07,
+        "magnesium_mg": 10.7,
+        "phosphorus_mg": 136.0,
+        "potassium_mg": 141.0,
+        "sodium_mg": 36.0,
+        "zinc_mg": 0.53,
+        "copper_mg": 0.017,
+        "manganese_mg": 0.009,
+        "selenium_mcg": 9.9,
+        "vitamin_a_rae_mcg": 1.0,
+        "vitamin_e_mg": 0.01,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.022,
+        "riboflavin_mg": 0.281,
+        "niacin_mg": 0.211,
+        "vitamin_b6_mg": 0.064,
+        "folate_mcg": null,
+        "choline_mg": 15.1,
+        "vitamin_k_mcg": 0.0
+      },
+      "macro_shares": {
+        "protein": 0.6972414960230158,
+        "fat": 0.056354713149433064,
+        "carbs": 0.24640379082755118
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.8480798093402203,
+            -0.4538033330390821
+          ],
+          "tsne": [
+            -4.174546241760254,
+            5.3557844161987305
+          ],
+          "umap": [
+            5.656176567077637,
+            2.301387310028076
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.593026070297298,
+            -0.6358111119327519
+          ],
+          "tsne": [
+            0.5559117197990417,
+            1.676315188407898
+          ],
+          "umap": [
+            8.029641151428223,
+            2.587064027786255
+          ]
+        }
+      }
+    },
+    {
+      "description": "Mustard, prepared, yellow",
+      "fdc_id": 326698,
+      "category": "Spices and Herbs",
+      "nutrients": {
+        "energy_kcal": 61.0,
+        "protein_g": 4.25,
+        "fat_g": 3.38,
+        "carbs_g": 5.3,
+        "fiber_g": 4.3,
+        "calcium_mg": 63.0,
+        "iron_mg": 1.59,
+        "magnesium_mg": 47.7,
+        "phosphorus_mg": 108.0,
+        "potassium_mg": 150.0,
+        "sodium_mg": 1100.0,
+        "zinc_mg": 0.64,
+        "copper_mg": 0.074,
+        "manganese_mg": 0.42,
+        "selenium_mcg": 34.0,
+        "vitamin_a_rae_mcg": 4.0,
+        "vitamin_e_mg": 0.35,
+        "vitamin_c_mg": 0.4,
+        "thiamin_mg": 0.189,
+        "riboflavin_mg": 0.066,
+        "niacin_mg": 0.561,
+        "vitamin_b6_mg": 0.069,
+        "folate_mcg": 7.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 1.5
+      },
+      "macro_shares": {
+        "protein": 0.24774118332847564,
+        "fat": 0.4433109880501311,
+        "carbs": 0.30894782862139314
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.38814312192334627,
+            0.43527521366245386
+          ],
+          "tsne": [
+            2.339442729949951,
+            -6.9693922996521
+          ],
+          "umap": [
+            4.9759297370910645,
+            0.9108255505561829
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            0.26032343133636343,
+            -0.17013921638130097
+          ],
+          "tsne": [
+            3.1848907470703125,
+            0.5838140845298767
+          ],
+          "umap": [
+            8.45994758605957,
+            3.398101568222046
+          ]
+        }
+      }
+    },
+    {
+      "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "fdc_id": 746782,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 60.0,
+        "protein_g": 3.27,
+        "fat_g": 3.2,
+        "carbs_g": 4.63,
+        "fiber_g": null,
+        "calcium_mg": 123.0,
+        "iron_mg": 0.0,
+        "magnesium_mg": 11.9,
+        "phosphorus_mg": 101.0,
+        "potassium_mg": 150.0,
+        "sodium_mg": 38.0,
+        "zinc_mg": 0.42,
+        "copper_mg": 0.001,
+        "manganese_mg": 0.0,
+        "selenium_mcg": 1.9,
+        "vitamin_a_rae_mcg": 32.0,
+        "vitamin_e_mg": 0.05,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.056,
+        "riboflavin_mg": 0.138,
+        "niacin_mg": 0.105,
+        "vitamin_b6_mg": 0.061,
+        "folate_mcg": 0.0,
+        "choline_mg": 17.8,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.21655629139072846,
+        "fat": 0.4768211920529801,
+        "carbs": 0.30662251655629136
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.846868509172617,
+            -0.2088583254925147
+          ],
+          "tsne": [
+            3.643033504486084,
+            -7.884742736816406
+          ],
+          "umap": [
+            4.718289852142334,
+            1.3987822532653809
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.63974013832531,
+            -1.1256653085633181
+          ],
+          "tsne": [
+            -3.0797996520996094,
+            3.140462875366211
+          ],
+          "umap": [
+            7.353627681732178,
+            1.6685336828231812
+          ]
+        }
+      }
+    },
+    {
+      "description": "Kiwifruit, green, raw",
+      "fdc_id": 327046,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 58.0,
+        "protein_g": 1.06,
+        "fat_g": 0.44,
+        "carbs_g": 14.0,
+        "fiber_g": 3.0,
+        "calcium_mg": 35.0,
+        "iron_mg": 0.24,
+        "magnesium_mg": 15.7,
+        "phosphorus_mg": 34.0,
+        "potassium_mg": 198.0,
+        "sodium_mg": 5.0,
+        "zinc_mg": 0.14,
+        "copper_mg": 0.134,
+        "manganese_mg": 0.064,
+        "selenium_mcg": 0.2,
+        "vitamin_a_rae_mcg": 4.0,
+        "vitamin_e_mg": 1.3,
+        "vitamin_c_mg": 74.7,
+        "thiamin_mg": 0.027,
+        "riboflavin_mg": 0.025,
+        "niacin_mg": 0.37,
+        "vitamin_b6_mg": 0.061,
+        "folate_mcg": 26.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 40.3
+      },
+      "macro_shares": {
+        "protein": 0.0660436137071651,
+        "fat": 0.0616822429906542,
+        "carbs": 0.8722741433021807
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.6067103052653993,
+            0.8861615145306349
+          ],
+          "tsne": [
+            4.857247352600098,
+            -5.626580715179443
+          ],
+          "umap": [
+            4.281696796417236,
+            0.04251866042613983
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.9745928241359016,
+            2.4569190741971054
+          ],
+          "tsne": [
+            -3.787233829498291,
+            -6.629420757293701
+          ],
+          "umap": [
+            11.135765075683594,
+            1.197773814201355
+          ]
+        }
+      }
+    },
+    {
+      "description": "Pears, raw, bartlett",
+      "fdc_id": 746773,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 57.0,
+        "protein_g": 0.38,
+        "fat_g": 0.16,
+        "carbs_g": 15.1,
+        "fiber_g": 3.1,
+        "calcium_mg": 8.0,
+        "iron_mg": 0.17,
+        "magnesium_mg": 5.7,
+        "phosphorus_mg": 10.0,
+        "potassium_mg": 87.0,
+        "sodium_mg": 7.0,
+        "zinc_mg": 0.07,
+        "copper_mg": 0.07,
+        "manganese_mg": 0.032,
+        "selenium_mcg": 0.2,
+        "vitamin_a_rae_mcg": 1.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 4.4,
+        "thiamin_mg": 0.012,
+        "riboflavin_mg": 0.026,
+        "niacin_mg": 0.164,
+        "vitamin_b6_mg": 0.026,
+        "folate_mcg": 6.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 3.8
+      },
+      "macro_shares": {
+        "protein": 0.02398989898989899,
+        "fat": 0.022727272727272728,
+        "carbs": 0.9532828282828283
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.8921762788191596,
+            1.072834752022814
+          ],
+          "tsne": [
+            4.975398540496826,
+            -5.383942127227783
+          ],
+          "umap": [
+            4.176997661590576,
+            -0.04474311321973801
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.9919362926526967,
+            1.9232269540101958
+          ],
+          "tsne": [
+            -6.475579261779785,
+            -2.3643014430999756
+          ],
+          "umap": [
+            11.504612922668457,
+            2.1546132564544678
+          ]
+        }
+      }
+    },
+    {
+      "description": "Fish, pollock, raw",
+      "fdc_id": 333476,
+      "category": "Finfish and Shellfish Products",
+      "nutrients": {
+        "energy_kcal": 56.0,
+        "protein_g": 12.3,
+        "fat_g": 0.41,
+        "carbs_g": 0.0,
+        "fiber_g": null,
+        "calcium_mg": 15.0,
+        "iron_mg": 0.22,
+        "magnesium_mg": 16.1,
+        "phosphorus_mg": 284.0,
+        "potassium_mg": 160.0,
+        "sodium_mg": 333.0,
+        "zinc_mg": 0.31,
+        "copper_mg": 0.031,
+        "manganese_mg": 0.011,
+        "selenium_mcg": 15.9,
+        "vitamin_a_rae_mcg": 3.0,
+        "vitamin_e_mg": 0.49,
+        "vitamin_c_mg": 0.0,
+        "thiamin_mg": 0.03,
+        "riboflavin_mg": 0.08,
+        "niacin_mg": 0.653,
+        "vitamin_b6_mg": 0.069,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": 0.0
+      },
+      "macro_shares": {
+        "protein": 0.930232558139535,
+        "fat": 0.06976744186046512,
+        "carbs": 0.0
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -0.7210531728595764,
+            -1.4156949711439952
+          ],
+          "tsne": [
+            -5.6057281494140625,
+            5.835231781005859
+          ],
+          "umap": [
+            6.361810207366943,
+            2.861443519592285
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.0225629973544839,
+            -1.2826957895666573
+          ],
+          "tsne": [
+            2.29133939743042,
+            1.6758204698562622
+          ],
+          "umap": [
+            7.9353814125061035,
+            3.1160731315612793
+          ]
+        }
+      }
+    },
+    {
+      "description": "Eggs, Grade A, Large, egg white",
+      "fdc_id": 747997,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 55.0,
+        "protein_g": 10.7,
+        "fat_g": 0.0,
+        "carbs_g": 2.36,
+        "fiber_g": null,
+        "calcium_mg": null,
+        "iron_mg": null,
+        "magnesium_mg": null,
+        "phosphorus_mg": null,
+        "potassium_mg": null,
+        "sodium_mg": null,
+        "zinc_mg": null,
+        "copper_mg": null,
+        "manganese_mg": null,
+        "selenium_mcg": 17.9,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": 0.391,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.8192955589586524,
+        "fat": 0.0,
+        "carbs": 0.18070444104134764
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.0101127061202522,
+            -0.6462804165616374
+          ],
+          "tsne": [
+            -4.414789199829102,
+            5.732607841491699
+          ],
+          "umap": [
+            5.8147406578063965,
+            2.5639235973358154
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.605337433420913,
+            -0.5035681162613784
+          ],
+          "tsne": [
+            0.5900773406028748,
+            0.6232125759124756
+          ],
+          "umap": [
+            7.763731956481934,
+            2.7815754413604736
+          ]
+        }
+      }
+    },
+    {
+      "description": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D",
+      "fdc_id": 746778,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 50.0,
+        "protein_g": 3.36,
+        "fat_g": 1.9,
+        "carbs_g": 4.9,
+        "fiber_g": null,
+        "calcium_mg": 126.0,
+        "iron_mg": 0.0,
+        "magnesium_mg": 12.0,
+        "phosphorus_mg": 103.0,
+        "potassium_mg": 159.0,
+        "sodium_mg": 39.0,
+        "zinc_mg": 0.43,
+        "copper_mg": 0.001,
+        "manganese_mg": 0.001,
+        "selenium_mcg": 1.8,
+        "vitamin_a_rae_mcg": 83.0,
+        "vitamin_e_mg": 0.03,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.059,
+        "riboflavin_mg": 0.137,
+        "niacin_mg": 0.112,
+        "vitamin_b6_mg": 0.061,
+        "folate_mcg": 2.0,
+        "choline_mg": 18.2,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.2680494615077782,
+        "fat": 0.3410450737933785,
+        "carbs": 0.39090546469884324
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.1040398253585424,
+            -0.19320246063679078
+          ],
+          "tsne": [
+            4.027242183685303,
+            -7.832439422607422
+          ],
+          "umap": [
+            4.454746723175049,
+            1.4916595220565796
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.606854222414372,
+            -0.9074617187238867
+          ],
+          "tsne": [
+            -2.389529228210449,
+            2.9395549297332764
+          ],
+          "umap": [
+            7.469202041625977,
+            1.8275009393692017
+          ]
+        }
+      }
+    },
+    {
+      "description": "Egg, white, raw, frozen, pasteurized",
+      "fdc_id": 323697,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 48.0,
+        "protein_g": 10.1,
+        "fat_g": 0.16,
+        "carbs_g": 0.74,
+        "fiber_g": null,
+        "calcium_mg": 9.0,
+        "iron_mg": 0.18,
+        "magnesium_mg": 10.6,
+        "phosphorus_mg": 0.0,
+        "potassium_mg": 130.0,
+        "sodium_mg": 144.0,
+        "zinc_mg": 0.02,
+        "copper_mg": 0.0,
+        "manganese_mg": 0.0,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.9017857142857143,
+        "fat": 0.03214285714285715,
+        "carbs": 0.06607142857142857
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.0105971706111256,
+            -1.0630290222389471
+          ],
+          "tsne": [
+            -4.9730305671691895,
+            5.92852783203125
+          ],
+          "umap": [
+            5.931905746459961,
+            2.6825168132781982
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.903682065384677,
+            0.03471970514866905
+          ],
+          "tsne": [
+            -3.2591967582702637,
+            -1.311021327972412
+          ],
+          "umap": [
+            9.597765922546387,
+            1.5891153812408447
+          ]
+        }
+      }
+    },
+    {
+      "description": "Oranges, raw, navels",
+      "fdc_id": 746771,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 47.0,
+        "protein_g": 0.91,
+        "fat_g": 0.15,
+        "carbs_g": 11.8,
+        "fiber_g": 2.0,
+        "calcium_mg": 43.0,
+        "iron_mg": 0.33,
+        "magnesium_mg": 10.7,
+        "phosphorus_mg": 23.0,
+        "potassium_mg": 166.0,
+        "sodium_mg": 9.0,
+        "zinc_mg": 0.11,
+        "copper_mg": 0.064,
+        "manganese_mg": 0.029,
+        "selenium_mcg": 0.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 59.1,
+        "thiamin_mg": 0.068,
+        "riboflavin_mg": 0.051,
+        "niacin_mg": 0.425,
+        "vitamin_b6_mg": 0.079,
+        "folate_mcg": 25.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 0.0
+      },
+      "macro_shares": {
+        "protein": 0.06974516190841157,
+        "fat": 0.025867024334163626,
+        "carbs": 0.9043878137574247
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.055588092003678,
+            0.4039590147062864
+          ],
+          "tsne": [
+            6.255638122558594,
+            -5.92186164855957
+          ],
+          "umap": [
+            3.5420472621917725,
+            -0.15432988107204437
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.4027677254095123,
+            1.517147564727798
+          ],
+          "tsne": [
+            -4.983130931854248,
+            -4.879771709442139
+          ],
+          "umap": [
+            11.938117980957031,
+            1.3839479684829712
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sauce, pasta, spaghetti/marinara, ready-to-serve",
+      "fdc_id": 332282,
+      "category": "Soups, Sauces, and Gravies",
+      "nutrients": {
+        "energy_kcal": 45.0,
+        "protein_g": 1.41,
+        "fat_g": 1.48,
+        "carbs_g": 8.05,
+        "fiber_g": 1.8,
+        "calcium_mg": 27.0,
+        "iron_mg": 0.78,
+        "magnesium_mg": 18.5,
+        "phosphorus_mg": 34.0,
+        "potassium_mg": 319.0,
+        "sodium_mg": 419.0,
+        "zinc_mg": 0.2,
+        "copper_mg": 0.081,
+        "manganese_mg": 0.137,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 32.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.11024237685691946,
+        "fat": 0.26035965598123534,
+        "carbs": 0.6293979671618452
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.6590951901144746,
+            -0.02555383461610645
+          ],
+          "tsne": [
+            5.802239418029785,
+            -6.970434665679932
+          ],
+          "umap": [
+            3.433684825897217,
+            -0.04042434319853783
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.5871046748023938,
+            0.14940622734751344
+          ],
+          "tsne": [
+            -0.9248104691505432,
+            -0.9050177335739136
+          ],
+          "umap": [
+            9.072936058044434,
+            1.6457163095474243
+          ]
+        }
+      }
+    },
+    {
+      "description": "Onions, red, raw",
+      "fdc_id": 790577,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 44.0,
+        "protein_g": 0.94,
+        "fat_g": 0.1,
+        "carbs_g": 9.93,
+        "fiber_g": 2.2,
+        "calcium_mg": 17.0,
+        "iron_mg": 0.24,
+        "magnesium_mg": 11.4,
+        "phosphorus_mg": 41.0,
+        "potassium_mg": 197.0,
+        "sodium_mg": 1.0,
+        "zinc_mg": 0.17,
+        "copper_mg": 0.058,
+        "manganese_mg": 0.119,
+        "selenium_mcg": 0.5,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 8.1,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.0847228481297882,
+        "fat": 0.020279405137449306,
+        "carbs": 0.8949977467327626
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.0498295991566753,
+            0.3826037487194979
+          ],
+          "tsne": [
+            5.901578426361084,
+            -6.251236915588379
+          ],
+          "umap": [
+            3.713109016418457,
+            0.08685536682605743
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.8356170018189086,
+            1.690240333279766
+          ],
+          "tsne": [
+            -5.0414628982543945,
+            -3.7200541496276855
+          ],
+          "umap": [
+            11.595719337463379,
+            1.7131372690200806
+          ]
+        }
+      }
+    },
+    {
+      "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+      "fdc_id": 746772,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 43.0,
+        "protein_g": 3.38,
+        "fat_g": 0.95,
+        "carbs_g": 5.18,
+        "fiber_g": null,
+        "calcium_mg": 126.0,
+        "iron_mg": 0.0,
+        "magnesium_mg": 12.0,
+        "phosphorus_mg": 103.0,
+        "potassium_mg": 159.0,
+        "sodium_mg": 39.0,
+        "zinc_mg": 0.43,
+        "copper_mg": 0.001,
+        "manganese_mg": 0.0,
+        "selenium_mcg": 2.1,
+        "vitamin_a_rae_mcg": 58.0,
+        "vitamin_e_mg": 0.02,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.057,
+        "riboflavin_mg": 0.14,
+        "niacin_mg": 0.113,
+        "vitamin_b6_mg": 0.06,
+        "folate_mcg": 2.0,
+        "choline_mg": 17.4,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.3159616732881515,
+        "fat": 0.19981304043000703,
+        "carbs": 0.48422528628184164
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.3628934091853047,
+            -0.16451035631793154
+          ],
+          "tsne": [
+            4.550190448760986,
+            -7.855930328369141
+          ],
+          "umap": [
+            4.286264419555664,
+            1.3482978343963623
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.696612617052934,
+            -0.7890558313493645
+          ],
+          "tsne": [
+            -2.407139778137207,
+            2.4717495441436768
+          ],
+          "umap": [
+            7.636291027069092,
+            1.4920156002044678
+          ]
+        }
+      }
+    },
+    {
+      "description": "Peaches, yellow, raw",
+      "fdc_id": 325430,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 42.0,
+        "protein_g": 0.91,
+        "fat_g": 0.27,
+        "carbs_g": 10.1,
+        "fiber_g": 1.5,
+        "calcium_mg": 4.0,
+        "iron_mg": 0.34,
+        "magnesium_mg": 8.0,
+        "phosphorus_mg": 22.0,
+        "potassium_mg": 122.0,
+        "sodium_mg": 13.0,
+        "zinc_mg": 0.23,
+        "copper_mg": 0.078,
+        "manganese_mg": 0.026,
+        "selenium_mcg": 2.1,
+        "vitamin_a_rae_mcg": 24.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 4.1,
+        "thiamin_mg": 0.024,
+        "riboflavin_mg": 0.031,
+        "niacin_mg": 0.806,
+        "vitamin_b6_mg": 0.025,
+        "folate_mcg": 6.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 3.0
+      },
+      "macro_shares": {
+        "protein": 0.07833010544437272,
+        "fat": 0.05229180116204003,
+        "carbs": 0.8693780933935873
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.196356717753538,
+            0.04512331404719008
+          ],
+          "tsne": [
+            7.112692356109619,
+            -6.132880687713623
+          ],
+          "umap": [
+            3.2016031742095947,
+            -0.6772350668907166
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.5015924485960728,
+            0.9958660870067417
+          ],
+          "tsne": [
+            -4.741811752319336,
+            -2.2588589191436768
+          ],
+          "umap": [
+            11.120591163635254,
+            1.8511676788330078
+          ]
+        }
+      }
+    },
+    {
+      "description": "Nectarines, raw",
+      "fdc_id": 327357,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 39.0,
+        "protein_g": 1.06,
+        "fat_g": 0.28,
+        "carbs_g": 9.18,
+        "fiber_g": 1.5,
+        "calcium_mg": 2.0,
+        "iron_mg": 0.3,
+        "magnesium_mg": 8.8,
+        "phosphorus_mg": 26.0,
+        "potassium_mg": 131.0,
+        "sodium_mg": 13.0,
+        "zinc_mg": 0.21,
+        "copper_mg": 0.082,
+        "manganese_mg": 0.047,
+        "selenium_mcg": 0.0,
+        "vitamin_a_rae_mcg": 21.0,
+        "vitamin_e_mg": 0.61,
+        "vitamin_c_mg": 2.9,
+        "thiamin_mg": 0.034,
+        "riboflavin_mg": 0.027,
+        "niacin_mg": 1.12,
+        "vitamin_b6_mg": 0.025,
+        "folate_mcg": 6.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 2.0
+      },
+      "macro_shares": {
+        "protein": 0.09751609935602576,
+        "fat": 0.0579576816927323,
+        "carbs": 0.8445262189512418
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.192654085441844,
+            -0.04079374301996938
+          ],
+          "tsne": [
+            7.1493306159973145,
+            -6.506113529205322
+          ],
+          "umap": [
+            3.090043067932129,
+            -0.3856198787689209
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.5196921314990264,
+            1.285036000257133
+          ],
+          "tsne": [
+            -5.3857526779174805,
+            -2.194493293762207
+          ],
+          "umap": [
+            11.301229476928711,
+            2.0081725120544434
+          ]
+        }
+      }
+    },
+    {
+      "description": "Onions, yellow, raw",
+      "fdc_id": 790646,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 38.0,
+        "protein_g": 0.83,
+        "fat_g": 0.05,
+        "carbs_g": 8.61,
+        "fiber_g": 1.9,
+        "calcium_mg": 15.0,
+        "iron_mg": 0.28,
+        "magnesium_mg": 9.0,
+        "phosphorus_mg": 34.0,
+        "potassium_mg": 182.0,
+        "sodium_mg": 1.0,
+        "zinc_mg": 0.2,
+        "copper_mg": 0.035,
+        "manganese_mg": 0.144,
+        "selenium_mcg": 0.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 8.2,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.08688824914943731,
+        "fat": 0.011777021722062287,
+        "carbs": 0.9013347291285003
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.2429770910687834,
+            0.16285383896940767
+          ],
+          "tsne": [
+            6.513492107391357,
+            -6.623910903930664
+          ],
+          "umap": [
+            3.168257713317871,
+            0.12906420230865479
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.1380154941771834,
+            1.714003909155116
+          ],
+          "tsne": [
+            -5.369239330291748,
+            -3.6606457233428955
+          ],
+          "umap": [
+            11.968274116516113,
+            1.579210638999939
+          ]
+        }
+      }
+    },
+    {
+      "description": "Grapefruit juice, white, canned or bottled, unsweetened",
+      "fdc_id": 325287,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 37.0,
+        "protein_g": 0.55,
+        "fat_g": 0.7,
+        "carbs_g": 7.59,
+        "fiber_g": 0.2,
+        "calcium_mg": 16.0,
+        "iron_mg": 0.07,
+        "magnesium_mg": 9.6,
+        "phosphorus_mg": 17.0,
+        "potassium_mg": 141.0,
+        "sodium_mg": 1.0,
+        "zinc_mg": 0.04,
+        "copper_mg": 0.032,
+        "manganese_mg": 0.02,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.22,
+        "vitamin_c_mg": 39.4,
+        "thiamin_mg": 0.062,
+        "riboflavin_mg": 0.02,
+        "niacin_mg": 0.253,
+        "vitamin_b6_mg": 0.0,
+        "folate_mcg": 12.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.05661348430262481,
+        "fat": 0.16212043232115286,
+        "carbs": 0.7812660833762224
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.7476047581706946,
+            -1.081745587270511
+          ],
+          "tsne": [
+            9.032613754272461,
+            -6.423971652984619
+          ],
+          "umap": [
+            2.7080435752868652,
+            -0.7407467365264893
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -4.239753201022677,
+            0.7905012255441533
+          ],
+          "tsne": [
+            -3.2493226528167725,
+            -4.351829528808594
+          ],
+          "umap": [
+            11.554409980773926,
+            1.0535868406295776
+          ]
+        }
+      }
+    },
+    {
+      "description": "Carrots, frozen, unprepared",
+      "fdc_id": 746764,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 37.0,
+        "protein_g": 0.81,
+        "fat_g": 0.47,
+        "carbs_g": 7.92,
+        "fiber_g": 3.2,
+        "calcium_mg": 33.0,
+        "iron_mg": 0.43,
+        "magnesium_mg": 10.8,
+        "phosphorus_mg": 31.0,
+        "potassium_mg": 210.0,
+        "sodium_mg": 66.0,
+        "zinc_mg": 0.28,
+        "copper_mg": 0.08,
+        "manganese_mg": 0.143,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.69,
+        "vitamin_c_mg": 2.2,
+        "thiamin_mg": 0.039,
+        "riboflavin_mg": 0.047,
+        "niacin_mg": 0.465,
+        "vitamin_b6_mg": 0.088,
+        "folate_mcg": 7.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 15.0
+      },
+      "macro_shares": {
+        "protein": 0.08275862068965519,
+        "fat": 0.10804597701149425,
+        "carbs": 0.8091954022988506
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.8476158186015685,
+            0.5769301751068071
+          ],
+          "tsne": [
+            4.648207664489746,
+            -6.338290214538574
+          ],
+          "umap": [
+            4.192042827606201,
+            0.31897613406181335
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.3009108469855972,
+            0.5590770030714517
+          ],
+          "tsne": [
+            -2.1913187503814697,
+            -0.10679961740970612
+          ],
+          "umap": [
+            9.642024993896484,
+            1.396120309829712
+          ]
+        }
+      }
+    },
+    {
+      "description": "Kale, frozen, cooked, boiled, drained, without salt",
+      "fdc_id": 326196,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 36.0,
+        "protein_g": 2.94,
+        "fat_g": 1.21,
+        "carbs_g": 5.3,
+        "fiber_g": null,
+        "calcium_mg": 150.0,
+        "iron_mg": 0.84,
+        "magnesium_mg": 25.0,
+        "phosphorus_mg": 42.0,
+        "potassium_mg": 144.0,
+        "sodium_mg": 16.0,
+        "zinc_mg": 0.27,
+        "copper_mg": 0.067,
+        "manganese_mg": 0.542,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 146.0,
+        "vitamin_e_mg": 1.61,
+        "vitamin_c_mg": 17.8,
+        "thiamin_mg": 0.063,
+        "riboflavin_mg": 0.14,
+        "niacin_mg": 0.457,
+        "vitamin_b6_mg": 0.063,
+        "folate_mcg": 65.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 418.0
+      },
+      "macro_shares": {
+        "protein": 0.26818700114025085,
+        "fat": 0.2483466362599772,
+        "carbs": 0.48346636259977194
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.4586932356647628,
+            -0.17748492688884251
+          ],
+          "tsne": [
+            4.723606109619141,
+            -7.813291549682617
+          ],
+          "umap": [
+            4.081267356872559,
+            1.036424160003662
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.4755113638407715,
+            1.3887186967149385
+          ],
+          "tsne": [
+            -4.6887431144714355,
+            -8.331915855407715
+          ],
+          "umap": [
+            10.43108081817627,
+            1.0794955492019653
+          ]
+        }
+      }
+    },
+    {
+      "description": "Onions, white, raw",
+      "fdc_id": 1104962,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 35.0,
+        "protein_g": 0.89,
+        "fat_g": 0.13,
+        "carbs_g": 7.68,
+        "fiber_g": 1.2,
+        "calcium_mg": 21.0,
+        "iron_mg": 0.15,
+        "magnesium_mg": 9.3,
+        "phosphorus_mg": 29.0,
+        "potassium_mg": 141.0,
+        "sodium_mg": 2.0,
+        "zinc_mg": 0.12,
+        "copper_mg": 0.047,
+        "manganese_mg": 0.099,
+        "selenium_mcg": 0.0,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.1004231311706629,
+        "fat": 0.03300423131170663,
+        "carbs": 0.8665726375176304
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.431430421688685,
+            -0.29541948995760803
+          ],
+          "tsne": [
+            7.784687042236328,
+            -6.63444185256958
+          ],
+          "umap": [
+            3.0677990913391113,
+            -0.5514867901802063
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.318207407204429,
+            1.4223627984851326
+          ],
+          "tsne": [
+            -5.260051250457764,
+            -3.128866672515869
+          ],
+          "umap": [
+            11.67129135131836,
+            1.7873475551605225
+          ]
+        }
+      }
+    },
+    {
+      "description": "Kale, raw",
+      "fdc_id": 323505,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 35.0,
+        "protein_g": 2.92,
+        "fat_g": 1.49,
+        "carbs_g": 4.42,
+        "fiber_g": 4.1,
+        "calcium_mg": 254.0,
+        "iron_mg": 1.6,
+        "magnesium_mg": 32.7,
+        "phosphorus_mg": 55.0,
+        "potassium_mg": 348.0,
+        "sodium_mg": 53.0,
+        "zinc_mg": 0.39,
+        "copper_mg": 0.053,
+        "manganese_mg": 0.92,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 241.0,
+        "vitamin_e_mg": 0.66,
+        "vitamin_c_mg": 93.4,
+        "thiamin_mg": 0.113,
+        "riboflavin_mg": 0.347,
+        "niacin_mg": 1.18,
+        "vitamin_b6_mg": 0.147,
+        "folate_mcg": 62.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 390.0
+      },
+      "macro_shares": {
+        "protein": 0.27308861351414543,
+        "fat": 0.3135375263034838,
+        "carbs": 0.4133738601823709
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.1065594766714222,
+            0.2957955135516718
+          ],
+          "tsne": [
+            2.828601598739624,
+            -7.07513427734375
+          ],
+          "umap": [
+            4.71628475189209,
+            0.786228597164154
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -0.3906187096353071,
+            1.4459144315382904
+          ],
+          "tsne": [
+            -4.394216060638428,
+            -8.504890441894531
+          ],
+          "umap": [
+            10.308660507202148,
+            0.926277220249176
+          ]
+        }
+      }
+    },
+    {
+      "description": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)",
+      "fdc_id": 746776,
+      "category": "Dairy and Egg Products",
+      "nutrients": {
+        "energy_kcal": 34.0,
+        "protein_g": 3.43,
+        "fat_g": 0.08,
+        "carbs_g": 4.92,
+        "fiber_g": null,
+        "calcium_mg": 132.0,
+        "iron_mg": 0.0,
+        "magnesium_mg": 12.5,
+        "phosphorus_mg": 107.0,
+        "potassium_mg": 167.0,
+        "sodium_mg": 41.0,
+        "zinc_mg": 0.45,
+        "copper_mg": 0.002,
+        "manganese_mg": 0.001,
+        "selenium_mcg": 2.0,
+        "vitamin_a_rae_mcg": 64.0,
+        "vitamin_e_mg": 0.0,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.056,
+        "riboflavin_mg": 0.131,
+        "niacin_mg": 0.118,
+        "vitamin_b6_mg": 0.058,
+        "folate_mcg": 2.0,
+        "choline_mg": 18.2,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.4021101992966003,
+        "fat": 0.021101992966002344,
+        "carbs": 0.5767878077373975
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.745143209666681,
+            -0.19067982542489453
+          ],
+          "tsne": [
+            5.224747657775879,
+            -8.338373184204102
+          ],
+          "umap": [
+            3.8280081748962402,
+            1.1964294910430908
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.8304153588163605,
+            -0.7160242168785197
+          ],
+          "tsne": [
+            -2.813406467437744,
+            2.2905831336975098
+          ],
+          "umap": [
+            7.222574234008789,
+            1.5434976816177368
+          ]
+        }
+      }
+    },
+    {
+      "description": "Melons, cantaloupe, raw",
+      "fdc_id": 746770,
+      "category": "Fruits and Fruit Juices",
+      "nutrients": {
+        "energy_kcal": 34.0,
+        "protein_g": 0.82,
+        "fat_g": 0.18,
+        "carbs_g": 8.16,
+        "fiber_g": 0.8,
+        "calcium_mg": 9.0,
+        "iron_mg": 0.38,
+        "magnesium_mg": 13.0,
+        "phosphorus_mg": 17.0,
+        "potassium_mg": 157.0,
+        "sodium_mg": 30.0,
+        "zinc_mg": 0.44,
+        "copper_mg": 0.085,
+        "manganese_mg": 0.046,
+        "selenium_mcg": 1.7,
+        "vitamin_a_rae_mcg": 232.0,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": 10.9,
+        "thiamin_mg": 0.049,
+        "riboflavin_mg": 0.027,
+        "niacin_mg": 0.694,
+        "vitamin_b6_mg": 0.04,
+        "folate_mcg": 14.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 2.7
+      },
+      "macro_shares": {
+        "protein": 0.08737346830047948,
+        "fat": 0.043153969099627064,
+        "carbs": 0.8694725625998935
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.5922977198325268,
+            -0.5309170321143986
+          ],
+          "tsne": [
+            8.402478218078613,
+            -6.517226696014404
+          ],
+          "umap": [
+            2.9244272708892822,
+            -0.8868761658668518
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.479691726979451,
+            0.6827864390115225
+          ],
+          "tsne": [
+            -3.9535536766052246,
+            -3.2613468170166016
+          ],
+          "umap": [
+            11.452920913696289,
+            1.6114757061004639
+          ]
+        }
+      }
+    },
+    {
+      "description": "Broccoli, raw",
+      "fdc_id": 747447,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 31.0,
+        "protein_g": 2.57,
+        "fat_g": 0.34,
+        "carbs_g": 6.27,
+        "fiber_g": 2.4,
+        "calcium_mg": 46.0,
+        "iron_mg": 0.69,
+        "magnesium_mg": 21.0,
+        "phosphorus_mg": 67.0,
+        "potassium_mg": 303.0,
+        "sodium_mg": 36.0,
+        "zinc_mg": 0.42,
+        "copper_mg": 0.059,
+        "manganese_mg": 0.197,
+        "selenium_mcg": 1.6,
+        "vitamin_a_rae_mcg": 8.0,
+        "vitamin_e_mg": 0.15,
+        "vitamin_c_mg": 91.3,
+        "thiamin_mg": 0.077,
+        "riboflavin_mg": 0.114,
+        "niacin_mg": 0.639,
+        "vitamin_b6_mg": 0.191,
+        "folate_mcg": 65.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 102.0
+      },
+      "macro_shares": {
+        "protein": 0.2675689744924518,
+        "fat": 0.07964601769911504,
+        "carbs": 0.6527850078084331
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -1.7957430227328044,
+            -0.017598925383317362
+          ],
+          "tsne": [
+            5.3704304695129395,
+            -7.8390703201293945
+          ],
+          "umap": [
+            3.6776931285858154,
+            0.908658504486084
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.1386875629446727,
+            1.6880629118941557
+          ],
+          "tsne": [
+            -3.846691370010376,
+            -7.167729377746582
+          ],
+          "umap": [
+            10.719770431518555,
+            0.9953581690788269
+          ]
+        }
+      }
+    },
+    {
+      "description": "Sauce, salsa, ready-to-serve",
+      "fdc_id": 746777,
+      "category": "Soups, Sauces, and Gravies",
+      "nutrients": {
+        "energy_kcal": 29.0,
+        "protein_g": 1.44,
+        "fat_g": 0.19,
+        "carbs_g": 6.74,
+        "fiber_g": 1.8,
+        "calcium_mg": 28.0,
+        "iron_mg": 0.42,
+        "magnesium_mg": 15.2,
+        "phosphorus_mg": 32.0,
+        "potassium_mg": 258.0,
+        "sodium_mg": 656.0,
+        "zinc_mg": 0.2,
+        "copper_mg": 0.065,
+        "manganese_mg": 0.11,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 24.0,
+        "vitamin_e_mg": 1.22,
+        "vitamin_c_mg": null,
+        "thiamin_mg": 0.035,
+        "riboflavin_mg": null,
+        "niacin_mg": 1.12,
+        "vitamin_b6_mg": 0.176,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": 4.2
+      },
+      "macro_shares": {
+        "protein": 0.16729596282311937,
+        "fat": 0.04966598896311356,
+        "carbs": 0.7830380482137671
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.210712287482399,
+            -0.15002239602582815
+          ],
+          "tsne": [
+            6.740634441375732,
+            -7.341760158538818
+          ],
+          "umap": [
+            3.1328561305999756,
+            0.25276288390159607
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -1.8429666555184028,
+            0.14009397217047795
+          ],
+          "tsne": [
+            -1.3699438571929932,
+            -1.3496617078781128
+          ],
+          "umap": [
+            9.227900505065918,
+            1.4524281024932861
+          ]
+        }
+      }
+    },
+    {
+      "description": "Tomatoes, grape, raw",
+      "fdc_id": 321360,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 27.0,
+        "protein_g": 0.83,
+        "fat_g": 0.63,
+        "carbs_g": 5.51,
+        "fiber_g": 2.1,
+        "calcium_mg": 11.0,
+        "iron_mg": 0.33,
+        "magnesium_mg": 11.9,
+        "phosphorus_mg": 28.0,
+        "potassium_mg": 260.0,
+        "sodium_mg": 6.0,
+        "zinc_mg": 0.2,
+        "copper_mg": 0.058,
+        "manganese_mg": 0.121,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": 0.98,
+        "vitamin_c_mg": 27.2,
+        "thiamin_mg": 0.075,
+        "riboflavin_mg": 0.065,
+        "niacin_mg": 0.805,
+        "vitamin_b6_mg": 0.06,
+        "folate_mcg": 10.0,
+        "choline_mg": 9.8,
+        "vitamin_k_mcg": 4.2
+      },
+      "macro_shares": {
+        "protein": 0.10699323235578471,
+        "fat": 0.18272639381243957,
+        "carbs": 0.7102803738317757
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.169272379836854,
+            -0.0906925409044359
+          ],
+          "tsne": [
+            6.390630722045898,
+            -7.723308086395264
+          ],
+          "umap": [
+            3.033911943435669,
+            0.6155752539634705
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.9375869563897825,
+            1.1568973599848893
+          ],
+          "tsne": [
+            -2.7278387546539307,
+            -3.52896785736084
+          ],
+          "umap": [
+            11.137639999389648,
+            1.089531421661377
+          ]
+        }
+      }
+    },
+    {
+      "description": "Beans, snap, green, canned, regular pack, drained solids",
+      "fdc_id": 321611,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 21.0,
+        "protein_g": 1.04,
+        "fat_g": 0.39,
+        "carbs_g": 4.11,
+        "fiber_g": null,
+        "calcium_mg": 36.0,
+        "iron_mg": 0.78,
+        "magnesium_mg": 12.7,
+        "phosphorus_mg": 23.0,
+        "potassium_mg": 97.0,
+        "sodium_mg": 282.0,
+        "zinc_mg": 0.19,
+        "copper_mg": 0.041,
+        "manganese_mg": 0.176,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.17254251347988386,
+        "fat": 0.14558274574865201,
+        "carbs": 0.681874740771464
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.266173335300756,
+            -0.2157947550984614
+          ],
+          "tsne": [
+            6.3924431800842285,
+            -8.36613655090332
+          ],
+          "umap": [
+            2.7969343662261963,
+            0.7247697710990906
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.3076733598528367,
+            0.24468547981813615
+          ],
+          "tsne": [
+            -1.9794609546661377,
+            -0.956950843334198
+          ],
+          "umap": [
+            9.055397033691406,
+            1.2419862747192383
+          ]
+        }
+      }
+    },
+    {
+      "description": "Tomatoes, canned, red, ripe, diced",
+      "fdc_id": 333281,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 18.0,
+        "protein_g": 0.84,
+        "fat_g": 0.5,
+        "carbs_g": 3.32,
+        "fiber_g": null,
+        "calcium_mg": 30.0,
+        "iron_mg": 0.57,
+        "magnesium_mg": 9.8,
+        "phosphorus_mg": 18.0,
+        "potassium_mg": 198.0,
+        "sodium_mg": 125.0,
+        "zinc_mg": 0.12,
+        "copper_mg": 0.052,
+        "manganese_mg": 0.068,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": null,
+        "vitamin_e_mg": null,
+        "vitamin_c_mg": null,
+        "thiamin_mg": null,
+        "riboflavin_mg": null,
+        "niacin_mg": null,
+        "vitamin_b6_mg": null,
+        "folate_mcg": null,
+        "choline_mg": null,
+        "vitamin_k_mcg": null
+      },
+      "macro_shares": {
+        "protein": 0.15894039735099336,
+        "fat": 0.21286660359508042,
+        "carbs": 0.6281929990539261
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.3569410812504685,
+            -0.32899001601752126
+          ],
+          "tsne": [
+            6.690191745758057,
+            -8.6580171585083
+          ],
+          "umap": [
+            2.643690347671509,
+            0.5642058253288269
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.51094004600269,
+            0.2990457750109452
+          ],
+          "tsne": [
+            -2.237992286682129,
+            -1.2995073795318604
+          ],
+          "umap": [
+            9.503746032714844,
+            1.1614128351211548
+          ]
+        }
+      }
+    },
+    {
+      "description": "Lettuce, cos or romaine, raw",
+      "fdc_id": 746769,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 17.0,
+        "protein_g": 1.24,
+        "fat_g": 0.26,
+        "carbs_g": 3.24,
+        "fiber_g": 1.8,
+        "calcium_mg": 35.0,
+        "iron_mg": 0.95,
+        "magnesium_mg": 13.7,
+        "phosphorus_mg": 30.0,
+        "potassium_mg": 253.0,
+        "sodium_mg": null,
+        "zinc_mg": 0.25,
+        "copper_mg": 0.048,
+        "manganese_mg": 0.127,
+        "selenium_mcg": 0.4,
+        "vitamin_a_rae_mcg": 436.0,
+        "vitamin_e_mg": 0.14,
+        "vitamin_c_mg": 4.6,
+        "thiamin_mg": 0.079,
+        "riboflavin_mg": 0.072,
+        "niacin_mg": 0.323,
+        "vitamin_b6_mg": 0.078,
+        "folate_mcg": 50.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 102.0
+      },
+      "macro_shares": {
+        "protein": 0.244817374136229,
+        "fat": 0.1154985192497532,
+        "carbs": 0.6396841066140178
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -2.484796503895902,
+            -0.6018271034686211
+          ],
+          "tsne": [
+            7.275167942047119,
+            -8.304464340209961
+          ],
+          "umap": [
+            2.5161774158477783,
+            0.3193146884441376
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -2.988165074997301,
+            0.910387232242909
+          ],
+          "tsne": [
+            -5.708413124084473,
+            -7.390629768371582
+          ],
+          "umap": [
+            10.623376846313477,
+            1.3575475215911865
+          ]
+        }
+      }
+    },
+    {
+      "description": "Pickles, cucumber, dill or kosher dill",
+      "fdc_id": 324653,
+      "category": "Vegetables and Vegetable Products",
+      "nutrients": {
+        "energy_kcal": 12.0,
+        "protein_g": 0.48,
+        "fat_g": 0.43,
+        "carbs_g": 1.99,
+        "fiber_g": 1.0,
+        "calcium_mg": 54.0,
+        "iron_mg": 0.23,
+        "magnesium_mg": 7.1,
+        "phosphorus_mg": 16.0,
+        "potassium_mg": 112.0,
+        "sodium_mg": 808.0,
+        "zinc_mg": 0.11,
+        "copper_mg": 0.026,
+        "manganese_mg": 0.056,
+        "selenium_mcg": null,
+        "vitamin_a_rae_mcg": 4.0,
+        "vitamin_e_mg": 0.12,
+        "vitamin_c_mg": 2.1,
+        "thiamin_mg": 0.047,
+        "riboflavin_mg": 0.057,
+        "niacin_mg": 0.109,
+        "vitamin_b6_mg": 0.034,
+        "folate_mcg": 8.0,
+        "choline_mg": null,
+        "vitamin_k_mcg": 16.8
+      },
+      "macro_shares": {
+        "protein": 0.13963636363636364,
+        "fat": 0.28145454545454546,
+        "carbs": 0.5789090909090909
+      },
+      "embeddings": {
+        "macros": {
+          "pca": [
+            -3.035426050605094,
+            -1.2367961507162402
+          ],
+          "tsne": [
+            8.382930755615234,
+            -7.97445011138916
+          ],
+          "umap": [
+            2.487673044204712,
+            -0.07122578471899033
+          ]
+        },
+        "macros_micros": {
+          "pca": [
+            -3.7319072317758817,
+            -0.37302769959273513
+          ],
+          "tsne": [
+            -3.284379005432129,
+            0.07896386086940765
+          ],
+          "umap": [
+            9.249567985534668,
+            1.1735954284667969
+          ]
+        }
+      }
+    }
+  ]
+}
