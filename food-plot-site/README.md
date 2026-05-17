@@ -12,6 +12,19 @@ From the repository root:
 
 That writes `data/foods.json` for the static app.
 
+## Expand the local data sources
+
+The site now reads every supported JSON file in the top-level `data/` directory, not just the FoundationFoods dump.
+
+To fetch a broader supplement from the USDA FoodData Central API:
+
+```bash
+./bin/python scripts/fetch_fdc_supplement.py
+./bin/python scripts/export_plot_data.py
+```
+
+This writes `data/fdc_supplement_search.json`, which includes additional foods such as olive oil from `Survey (FNDDS)` and `SR Legacy` search results.
+
 ## Serve locally
 
 ```bash

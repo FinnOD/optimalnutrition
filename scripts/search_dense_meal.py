@@ -26,8 +26,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "dataset",
         nargs="?",
-        default="data/FoodData_Central_foundation_food_json_2026-04-30.json",
-        help="Path to the FoundationFoods JSON file.",
+        default="data",
+        help="Path to a FoodData Central JSON file or a directory of local JSON sources.",
     )
     parser.add_argument("--top-candidates", type=int, default=60, help="How many foods to consider in the search pool.")
     parser.add_argument("--max-foods", type=int, choices=(1, 2, 3), default=3, help="Maximum foods in a meal.")

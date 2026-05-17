@@ -77,8 +77,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "dataset",
         nargs="?",
-        default="data/FoodData_Central_foundation_food_json_2026-04-30.json",
-        help="Path to the FoundationFoods JSON file.",
+        default="data",
+        help="Path to a FoodData Central JSON file or a directory of local JSON sources.",
     )
     parser.add_argument(
         "--output",

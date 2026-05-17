@@ -1,0 +1,835 @@
+{
+  "source": "FoodData Central API search",
+  "queries": [
+    "olive oil",
+    "avocado oil",
+    "canola oil",
+    "sesame oil",
+    "sunflower oil",
+    "peanut oil",
+    "butter",
+    "ghee",
+    "lard",
+    "almonds",
+    "peanuts",
+    "walnuts",
+    "cashews",
+    "oats",
+    "rice",
+    "pasta",
+    "bread",
+    "potato",
+    "sweet potato",
+    "banana",
+    "beans",
+    "lentils",
+    "chickpeas",
+    "tofu",
+    "beef",
+    "chicken breast",
+    "salmon",
+    "tuna",
+    "yogurt",
+    "milk",
+    "cheddar cheese",
+    "egg"
+  ],
+  "dataTypes": [
+    "Foundation",
+    "SR Legacy",
+    "Survey (FNDDS)"
+  ],
+  "generatedWithKey": "DEMO_KEY",
+  "searches": [
+    {
+      "query": "olive oil",
+      "hits": 214296,
+      "returned": 1
+    },
+    {
+      "query": "avocado oil",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "canola oil",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "sesame oil",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "sunflower oil",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "peanut oil",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "butter",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "ghee",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "lard",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "almonds",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "peanuts",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "walnuts",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "cashews",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "oats",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "rice",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "pasta",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "bread",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "potato",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "sweet potato",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "banana",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "beans",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "lentils",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "chickpeas",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "tofu",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "beef",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "chicken breast",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "salmon",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "tuna",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "yogurt",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "milk",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "cheddar cheese",
+      "error": "curl: (56) The requested URL returned error: 429"
+    },
+    {
+      "query": "egg",
+      "error": "curl: (56) The requested URL returned error: 429"
+    }
+  ],
+  "SupplementalFoods": [
+    {
+      "description": "Olive oil",
+      "fdcId": 2710186,
+      "dataType": "Survey (FNDDS)",
+      "foodCategory": "Salad dressings and vegetable oils",
+      "foodNutrients": [
+        {
+          "nutrientId": 1003,
+          "nutrientName": "Protein",
+          "nutrientNumber": "203",
+          "unitName": "G",
+          "value": 0,
+          "rank": 600,
+          "indentLevel": 1,
+          "foodNutrientId": 34448289
+        },
+        {
+          "nutrientId": 1004,
+          "nutrientName": "Total lipid (fat)",
+          "nutrientNumber": "204",
+          "unitName": "G",
+          "value": 100,
+          "rank": 800,
+          "indentLevel": 1,
+          "foodNutrientId": 34448290
+        },
+        {
+          "nutrientId": 1005,
+          "nutrientName": "Carbohydrate, by difference",
+          "nutrientNumber": "205",
+          "unitName": "G",
+          "value": 0,
+          "rank": 1110,
+          "indentLevel": 2,
+          "foodNutrientId": 34448291
+        },
+        {
+          "nutrientId": 1008,
+          "nutrientName": "Energy",
+          "nutrientNumber": "208",
+          "unitName": "KCAL",
+          "value": 900,
+          "rank": 300,
+          "indentLevel": 1,
+          "foodNutrientId": 34448292
+        },
+        {
+          "nutrientId": 1018,
+          "nutrientName": "Alcohol, ethyl",
+          "nutrientNumber": "221",
+          "unitName": "G",
+          "value": 0,
+          "rank": 18200,
+          "indentLevel": 1,
+          "foodNutrientId": 34448293
+        },
+        {
+          "nutrientId": 1051,
+          "nutrientName": "Water",
+          "nutrientNumber": "255",
+          "unitName": "G",
+          "value": 0,
+          "rank": 100,
+          "indentLevel": 1,
+          "foodNutrientId": 34448294
+        },
+        {
+          "nutrientId": 1057,
+          "nutrientName": "Caffeine",
+          "nutrientNumber": "262",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 18300,
+          "indentLevel": 0,
+          "foodNutrientId": 34448295
+        },
+        {
+          "nutrientId": 1058,
+          "nutrientName": "Theobromine",
+          "nutrientNumber": "263",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 18400,
+          "indentLevel": 0,
+          "foodNutrientId": 34448296
+        },
+        {
+          "nutrientId": 2000,
+          "nutrientName": "Total Sugars",
+          "nutrientNumber": "269",
+          "unitName": "G",
+          "value": 0,
+          "rank": 1510,
+          "indentLevel": 3,
+          "foodNutrientId": 34448297
+        },
+        {
+          "nutrientId": 1079,
+          "nutrientName": "Fiber, total dietary",
+          "nutrientNumber": "291",
+          "unitName": "G",
+          "value": 0,
+          "rank": 1200,
+          "indentLevel": 3,
+          "foodNutrientId": 34448298
+        },
+        {
+          "nutrientId": 1087,
+          "nutrientName": "Calcium, Ca",
+          "nutrientNumber": "301",
+          "unitName": "MG",
+          "value": 1,
+          "rank": 5300,
+          "indentLevel": 1,
+          "foodNutrientId": 34448299
+        },
+        {
+          "nutrientId": 1089,
+          "nutrientName": "Iron, Fe",
+          "nutrientNumber": "303",
+          "unitName": "MG",
+          "value": 0.56,
+          "rank": 5400,
+          "indentLevel": 1,
+          "foodNutrientId": 34448300
+        },
+        {
+          "nutrientId": 1090,
+          "nutrientName": "Magnesium, Mg",
+          "nutrientNumber": "304",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 5500,
+          "indentLevel": 1,
+          "foodNutrientId": 34448301
+        },
+        {
+          "nutrientId": 1091,
+          "nutrientName": "Phosphorus, P",
+          "nutrientNumber": "305",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 5600,
+          "indentLevel": 1,
+          "foodNutrientId": 34448302
+        },
+        {
+          "nutrientId": 1092,
+          "nutrientName": "Potassium, K",
+          "nutrientNumber": "306",
+          "unitName": "MG",
+          "value": 1,
+          "rank": 5700,
+          "indentLevel": 1,
+          "foodNutrientId": 34448303
+        },
+        {
+          "nutrientId": 1093,
+          "nutrientName": "Sodium, Na",
+          "nutrientNumber": "307",
+          "unitName": "MG",
+          "value": 2,
+          "rank": 5800,
+          "indentLevel": 1,
+          "foodNutrientId": 34448304
+        },
+        {
+          "nutrientId": 1095,
+          "nutrientName": "Zinc, Zn",
+          "nutrientNumber": "309",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 5900,
+          "indentLevel": 1,
+          "foodNutrientId": 34448305
+        },
+        {
+          "nutrientId": 1098,
+          "nutrientName": "Copper, Cu",
+          "nutrientNumber": "312",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 6000,
+          "indentLevel": 1,
+          "foodNutrientId": 34448306
+        },
+        {
+          "nutrientId": 1103,
+          "nutrientName": "Selenium, Se",
+          "nutrientNumber": "317",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 6200,
+          "indentLevel": 1,
+          "foodNutrientId": 34448307
+        },
+        {
+          "nutrientId": 1105,
+          "nutrientName": "Retinol",
+          "nutrientNumber": "319",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7430,
+          "indentLevel": 2,
+          "foodNutrientId": 34448308
+        },
+        {
+          "nutrientId": 1106,
+          "nutrientName": "Vitamin A, RAE",
+          "nutrientNumber": "320",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7420,
+          "indentLevel": 1,
+          "foodNutrientId": 34448309
+        },
+        {
+          "nutrientId": 1107,
+          "nutrientName": "Carotene, beta",
+          "nutrientNumber": "321",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7440,
+          "indentLevel": 2,
+          "foodNutrientId": 34448310
+        },
+        {
+          "nutrientId": 1108,
+          "nutrientName": "Carotene, alpha",
+          "nutrientNumber": "322",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7450,
+          "indentLevel": 2,
+          "foodNutrientId": 34448311
+        },
+        {
+          "nutrientId": 1109,
+          "nutrientName": "Vitamin E (alpha-tocopherol)",
+          "nutrientNumber": "323",
+          "unitName": "MG",
+          "value": 20.88,
+          "rank": 7905,
+          "indentLevel": 1,
+          "foodNutrientId": 34448312
+        },
+        {
+          "nutrientId": 1114,
+          "nutrientName": "Vitamin D (D2 + D3)",
+          "nutrientNumber": "328",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 8700,
+          "indentLevel": 1,
+          "foodNutrientId": 34448313
+        },
+        {
+          "nutrientId": 1120,
+          "nutrientName": "Cryptoxanthin, beta",
+          "nutrientNumber": "334",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7460,
+          "indentLevel": 2,
+          "foodNutrientId": 34448314
+        },
+        {
+          "nutrientId": 1122,
+          "nutrientName": "Lycopene",
+          "nutrientNumber": "337",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7530,
+          "indentLevel": 1,
+          "foodNutrientId": 34448315
+        },
+        {
+          "nutrientId": 1123,
+          "nutrientName": "Lutein + zeaxanthin",
+          "nutrientNumber": "338",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7560,
+          "indentLevel": 1,
+          "foodNutrientId": 34448316
+        },
+        {
+          "nutrientId": 1162,
+          "nutrientName": "Vitamin C, total ascorbic acid",
+          "nutrientNumber": "401",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 6300,
+          "indentLevel": 1,
+          "foodNutrientId": 34448317
+        },
+        {
+          "nutrientId": 1165,
+          "nutrientName": "Thiamin",
+          "nutrientNumber": "404",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 6400,
+          "indentLevel": 1,
+          "foodNutrientId": 34448318
+        },
+        {
+          "nutrientId": 1166,
+          "nutrientName": "Riboflavin",
+          "nutrientNumber": "405",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 6500,
+          "indentLevel": 1,
+          "foodNutrientId": 34448319
+        },
+        {
+          "nutrientId": 1167,
+          "nutrientName": "Niacin",
+          "nutrientNumber": "406",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 6600,
+          "indentLevel": 1,
+          "foodNutrientId": 34448320
+        },
+        {
+          "nutrientId": 1175,
+          "nutrientName": "Vitamin B-6",
+          "nutrientNumber": "415",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 6800,
+          "indentLevel": 1,
+          "foodNutrientId": 34448321
+        },
+        {
+          "nutrientId": 1177,
+          "nutrientName": "Folate, total",
+          "nutrientNumber": "417",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 6900,
+          "indentLevel": 1,
+          "foodNutrientId": 34448322
+        },
+        {
+          "nutrientId": 1178,
+          "nutrientName": "Vitamin B-12",
+          "nutrientNumber": "418",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7300,
+          "indentLevel": 1,
+          "foodNutrientId": 34448323
+        },
+        {
+          "nutrientId": 1180,
+          "nutrientName": "Choline, total",
+          "nutrientNumber": "421",
+          "unitName": "MG",
+          "value": 0.3,
+          "rank": 7220,
+          "indentLevel": 1,
+          "foodNutrientId": 34448324
+        },
+        {
+          "nutrientId": 1185,
+          "nutrientName": "Vitamin K (phylloquinone)",
+          "nutrientNumber": "430",
+          "unitName": "UG",
+          "value": 26,
+          "rank": 8800,
+          "indentLevel": 1,
+          "foodNutrientId": 34448325
+        },
+        {
+          "nutrientId": 1186,
+          "nutrientName": "Folic acid",
+          "nutrientNumber": "431",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7000,
+          "indentLevel": 0,
+          "foodNutrientId": 34448326
+        },
+        {
+          "nutrientId": 1187,
+          "nutrientName": "Folate, food",
+          "nutrientNumber": "432",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7100,
+          "indentLevel": 1,
+          "foodNutrientId": 34448327
+        },
+        {
+          "nutrientId": 1190,
+          "nutrientName": "Folate, DFE",
+          "nutrientNumber": "435",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7200,
+          "indentLevel": 1,
+          "foodNutrientId": 34448328
+        },
+        {
+          "nutrientId": 1242,
+          "nutrientName": "Vitamin E, added",
+          "nutrientNumber": "573",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 7920,
+          "indentLevel": 0,
+          "foodNutrientId": 34448329
+        },
+        {
+          "nutrientId": 1246,
+          "nutrientName": "Vitamin B-12, added",
+          "nutrientNumber": "578",
+          "unitName": "UG",
+          "value": 0,
+          "rank": 7340,
+          "indentLevel": 0,
+          "foodNutrientId": 34448330
+        },
+        {
+          "nutrientId": 1253,
+          "nutrientName": "Cholesterol",
+          "nutrientNumber": "601",
+          "unitName": "MG",
+          "value": 0,
+          "rank": 15700,
+          "indentLevel": 1,
+          "foodNutrientId": 34448331
+        },
+        {
+          "nutrientId": 1258,
+          "nutrientName": "Fatty acids, total saturated",
+          "nutrientNumber": "606",
+          "unitName": "G",
+          "value": 15.52,
+          "rank": 9700,
+          "indentLevel": 1,
+          "foodNutrientId": 34448332
+        },
+        {
+          "nutrientId": 1259,
+          "nutrientName": "SFA 4:0",
+          "nutrientNumber": "607",
+          "unitName": "G",
+          "value": 0.001,
+          "rank": 9800,
+          "indentLevel": 2,
+          "foodNutrientId": 34448333
+        },
+        {
+          "nutrientId": 1260,
+          "nutrientName": "SFA 6:0",
+          "nutrientNumber": "608",
+          "unitName": "G",
+          "value": 0,
+          "rank": 9900,
+          "indentLevel": 2,
+          "foodNutrientId": 34448334
+        },
+        {
+          "nutrientId": 1261,
+          "nutrientName": "SFA 8:0",
+          "nutrientNumber": "609",
+          "unitName": "G",
+          "value": 0.001,
+          "rank": 10000,
+          "indentLevel": 2,
+          "foodNutrientId": 34448335
+        },
+        {
+          "nutrientId": 1262,
+          "nutrientName": "SFA 10:0",
+          "nutrientNumber": "610",
+          "unitName": "G",
+          "value": 0.001,
+          "rank": 10100,
+          "indentLevel": 2,
+          "foodNutrientId": 34448336
+        },
+        {
+          "nutrientId": 1263,
+          "nutrientName": "SFA 12:0",
+          "nutrientNumber": "611",
+          "unitName": "G",
+          "value": 0.001,
+          "rank": 10300,
+          "indentLevel": 2,
+          "foodNutrientId": 34448337
+        },
+        {
+          "nutrientId": 1264,
+          "nutrientName": "SFA 14:0",
+          "nutrientNumber": "612",
+          "unitName": "G",
+          "value": 0.013,
+          "rank": 10500,
+          "indentLevel": 2,
+          "foodNutrientId": 34448338
+        },
+        {
+          "nutrientId": 1265,
+          "nutrientName": "SFA 16:0",
+          "nutrientNumber": "613",
+          "unitName": "G",
+          "value": 12.19,
+          "rank": 10700,
+          "indentLevel": 2,
+          "foodNutrientId": 34448339
+        },
+        {
+          "nutrientId": 1266,
+          "nutrientName": "SFA 18:0",
+          "nutrientNumber": "614",
+          "unitName": "G",
+          "value": 2.617,
+          "rank": 10900,
+          "indentLevel": 2,
+          "foodNutrientId": 34448340
+        },
+        {
+          "nutrientId": 1268,
+          "nutrientName": "MUFA 18:1",
+          "nutrientNumber": "617",
+          "unitName": "G",
+          "value": 66.99,
+          "rank": 12100,
+          "indentLevel": 2,
+          "foodNutrientId": 34448341
+        },
+        {
+          "nutrientId": 1269,
+          "nutrientName": "PUFA 18:2",
+          "nutrientNumber": "618",
+          "unitName": "G",
+          "value": 8.817,
+          "rank": 13100,
+          "indentLevel": 2,
+          "foodNutrientId": 34448342
+        },
+        {
+          "nutrientId": 1270,
+          "nutrientName": "PUFA 18:3",
+          "nutrientNumber": "619",
+          "unitName": "G",
+          "value": 0.638,
+          "rank": 13900,
+          "indentLevel": 2,
+          "foodNutrientId": 34448343
+        },
+        {
+          "nutrientId": 1271,
+          "nutrientName": "PUFA 20:4",
+          "nutrientNumber": "620",
+          "unitName": "G",
+          "value": 0.013,
+          "rank": 14700,
+          "indentLevel": 2,
+          "foodNutrientId": 34448344
+        },
+        {
+          "nutrientId": 1272,
+          "nutrientName": "PUFA 22:6 n-3 (DHA)",
+          "nutrientNumber": "621",
+          "unitName": "G",
+          "value": 0,
+          "rank": 15300,
+          "indentLevel": 2,
+          "foodNutrientId": 34448345
+        },
+        {
+          "nutrientId": 1275,
+          "nutrientName": "MUFA 16:1",
+          "nutrientNumber": "626",
+          "unitName": "G",
+          "value": 1.072,
+          "rank": 11700,
+          "indentLevel": 2,
+          "foodNutrientId": 34448346
+        },
+        {
+          "nutrientId": 1276,
+          "nutrientName": "PUFA 18:4",
+          "nutrientNumber": "627",
+          "unitName": "G",
+          "value": 0,
+          "rank": 14250,
+          "indentLevel": 2,
+          "foodNutrientId": 34448347
+        },
+        {
+          "nutrientId": 1277,
+          "nutrientName": "MUFA 20:1",
+          "nutrientNumber": "628",
+          "unitName": "G",
+          "value": 0.284,
+          "rank": 12400,
+          "indentLevel": 2,
+          "foodNutrientId": 34448348
+        },
+        {
+          "nutrientId": 1278,
+          "nutrientName": "PUFA 20:5 n-3 (EPA)",
+          "nutrientNumber": "629",
+          "unitName": "G",
+          "value": 0,
+          "rank": 15000,
+          "indentLevel": 2,
+          "foodNutrientId": 34448349
+        },
+        {
+          "nutrientId": 1279,
+          "nutrientName": "MUFA 22:1",
+          "nutrientNumber": "630",
+          "unitName": "G",
+          "value": 0.001,
+          "rank": 12500,
+          "indentLevel": 2,
+          "foodNutrientId": 34448350
+        },
+        {
+          "nutrientId": 1280,
+          "nutrientName": "PUFA 22:5 n-3 (DPA)",
+          "nutrientNumber": "631",
+          "unitName": "G",
+          "value": 0,
+          "rank": 15200,
+          "indentLevel": 2,
+          "foodNutrientId": 34448351
+        },
+        {
+          "nutrientId": 1292,
+          "nutrientName": "Fatty acids, total monounsaturated",
+          "nutrientNumber": "645",
+          "unitName": "G",
+          "value": 68.42,
+          "rank": 11400,
+          "indentLevel": 1,
+          "foodNutrientId": 34448352
+        },
+        {
+          "nutrientId": 1293,
+          "nutrientName": "Fatty acids, total polyunsaturated",
+          "nutrientNumber": "646",
+          "unitName": "G",
+          "value": 9.469,
+          "rank": 12900,
+          "indentLevel": 1,
+          "foodNutrientId": 34448353
+        }
+      ],
+      "publicationDate": "2024-10-31"
+    }
+  ]
+}

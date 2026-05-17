@@ -22,8 +22,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "dataset",
         nargs="?",
-        default="data/FoodData_Central_foundation_food_json_2026-04-30.json",
-        help="Path to the FoundationFoods JSON file.",
+        default="data",
+        help="Path to a FoodData Central JSON file or a directory of local JSON sources.",
     )
     parser.add_argument("--top", type=int, default=10, help="How many rows to show in each ranking.")
     return parser.parse_args()
